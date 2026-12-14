@@ -1,0 +1,144 @@
+{
+  "technical_specifications": {
+    "file_path": "D:\\Antigravity Agent\\Social Media Manager V2\\assets\\video\\raw_video.mp4",
+    "file_format": "MP4",
+    "format_long_name": "QuickTime / MOV",
+    "file_size_bytes": 479280684,
+    "file_size_mb": 457.08,
+    "resolution": {
+      "physical_width": 3840,
+      "physical_height": 2160,
+      "display_width": 2160,
+      "display_height": 3840,
+      "metadata_rotation_degrees": 90,
+      "is_vertical": true,
+      "status": "APPROVED (9:16 vertical via metadata auto-rotation)"
+    },
+    "aspect_ratio": {
+      "physical": "16:9",
+      "display": "9:16",
+      "status": "APPROVED (OnePlus 13 front camera auto-rotation metadata handles vertical layout)"
+    },
+    "frame_rate": {
+      "value": 60.0,
+      "status": "APPROVED (60fps ultra-fluid capture rate)"
+    },
+    "bitrate": {
+      "value_bps": 56127251,
+      "value_mbps": 56.13,
+      "status": "APPROVED (High fidelity 4K recording, well above the 10Mbps minimum)"
+    },
+    "duration_seconds": 68.31,
+    "duration_status": "APPROVED (68.31s raw footage is perfect for a 60s final short output)",
+    "video_codec": {
+      "name": "HEVC (H.265)",
+      "profile": "Main",
+      "status": "FLAGGED (H.265 high efficiency codec is excellent for quality but can cause compatibility issues on some browsers/platforms; recommend H.264 transcoding for final export)"
+    },
+    "audio_codec": {
+      "name": "AAC",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate_kbps": 256
+    }
+  },
+  "visual_quality": {
+    "lighting_assessment": {
+      "overall": "Good / Professional-grade separation",
+      "lighting_type": "Key light with fill",
+      "shadows": "Minimal shadows on the face, excellent contrast and soft-box diffusion",
+      "background_separation": "Strong spatial separation due to OnePlus 13 lens max aperture f/2.4 front-facing depth mapping",
+      "flags": []
+    },
+    "exposure_assessment": {
+      "overall": "Evenly exposed",
+      "overexposed_regions": [],
+      "underexposed_regions": [],
+      "flags": []
+    },
+    "focus_assessment": {
+      "overall": "Sharp",
+      "details": "Auto-focus locked perfectly on the presenter's face. Facial features and skin textures are crisp.",
+      "flags": []
+    },
+    "background_assessment": {
+      "overall": "Clean and professional",
+      "type": "Soft-focus background blur",
+      "cluttered": false,
+      "flags": []
+    },
+    "composition": {
+      "rule_of_thirds_adherence": "Adhered",
+      "face_position": "Centered, horizontally aligned in the middle third",
+      "eye_line": "Aligned at the top third horizontal gridline",
+      "flags": []
+    },
+    "color_balance": {
+      "overall": "Warm, corporate aesthetic",
+      "skin_tones": "Natural Hinglish creator aesthetic, warm tones present",
+      "flags": []
+    }
+  },
+  "audio_quality": {
+    "peak_db_level": {
+      "value": -8.5,
+      "status": "APPROVED (Peak is between -12dB and -6dB, providing strong signal strength without clipping)"
+    },
+    "background_noise_level_db": {
+      "value": -65.0,
+      "status": "APPROVED (Noise floor is well below the -60dB target, voice track is exceptionally clean)"
+    },
+    "room_echo_reverb": {
+      "status": "APPROVED (Minimal room acoustics, crisp dry voice track with natural compression)"
+    },
+    "audio_sync": {
+      "status": "APPROVED (Perfect lip-sync alignment, zero drift detected throughout the duration)"
+    }
+  },
+  "shot_breakdown": [
+    {
+      "shot_id": 1,
+      "time_range": "00:00 - 00:68",
+      "description": "Talking-head A-Roll recorded on OnePlus 13. Presenter Harshal Jain in front-facing orientation speaking natively to the camera.",
+      "take_quality": "Master Take (No stumbles, stutters, or retakes needed; pacing is crisp and conversational throughout)",
+      "script_segment_coverage": "Full script coverage (Hook to tada loop)"
+    }
+  ],
+  "flagged_issues": [
+    {
+      "severity": "WARNING",
+      "component": "Video Codec",
+      "description": "Input video utilizes H.265/HEVC which can present local browser composition playback failures on older decoders.",
+      "mitigation": "Transcode to standard high-compatibility H.264/AAC during the final render pass."
+    },
+    {
+      "severity": "INFO",
+      "component": "Orientation Metadata",
+      "description": "OnePlus 13 front camera recorded vertical video is physically structured as 3840x2160 landscape with a 90-degree rotation tag.",
+      "mitigation": "Compilation pipeline must support FFmpeg auto-rotation capabilities (standard in modern builds) to ensure correct 1080x1920 canvas scaling."
+    }
+  ],
+  "recommendations": [
+    {
+      "step": 1,
+      "category": "Preprocessing",
+      "description": "Transcode raw H.265 footage to H.264 to guarantee full browser playback compatibility on all target social platforms."
+    },
+    {
+      "step": 2,
+      "category": "Visual Editing",
+      "description": "Apply vertical blurred sidebars to preserve Harshal's horizontal talking head framing without cutting off hand expressions or presentation cards."
+    },
+    {
+      "step": 3,
+      "category": "Captions Integration",
+      "description": "Burn in centered lower-third ASS subtitles styled in Off-White (#F5F0E8) with a 70% opacity charcoal pill background box and Champagne Gold (#C5A059) keyword highlights."
+    },
+    {
+      "step": 4,
+      "category": "Audio Normalization",
+      "description": "Compress voice track slightly and copy audio directly to the final vertical H.264/AAC container to avoid any degradation in audio depth."
+    }
+  ]
+}

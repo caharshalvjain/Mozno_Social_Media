@@ -1,0 +1,20 @@
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+ENV/
+env/
+
+# Project Secrets & Telemetry (Crucial for Privacy)
+config/secrets.json
+config/usage_stats.json
+.env
+
+# Content Outputs
+outputs/
+
+# OS Specific
+.DS_Store
+Thumbs.db

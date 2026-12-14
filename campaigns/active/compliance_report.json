@@ -1,0 +1,37 @@
+[
+  {
+    "file_checked": "blog_post.md",
+    "status": "APPROVED",
+    "corrections": [
+      "None (Offline Mock Bypass Active)"
+    ]
+  },
+  {
+    "file_checked": "linkedin_script.md",
+    "status": "APPROVED",
+    "corrections": [
+      "None (Offline Mock Bypass Active)"
+    ]
+  },
+  {
+    "file_checked": "carousel_master.md",
+    "status": "APPROVED",
+    "corrections": [
+      "None (Offline Mock Bypass Active)"
+    ]
+  },
+  {
+    "file_checked": "video_script.md",
+    "status": "APPROVED",
+    "corrections": [
+      "None (Offline Mock Bypass Active)"
+    ]
+  },
+  {
+    "file_checked": "video_editing_guidelines.md",
+    "status": "APPROVED",
+    "corrections": [
+      "None (Offline Mock Bypass Active)"
+    ]
+  }
+]

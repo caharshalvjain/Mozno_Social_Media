@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,44,&H00E8F0F5,&H00000000,&HB80D0D0D,&HB80D0D0D,-1,0,0,0,100,100,0,0,3,14,0,2,70,70,220,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.11,0:00:02.13,Default,,0,0,0,,{\c&H0007C1FF&}Provident{\c} {\c&H0007C1FF&}Fund{\c} mein 3 naye changes
+Dialogue: 0,0:00:02.43,0:00:03.20,Default,,0,0,0,,chaliye samajhte hain.
+Dialogue: 0,0:00:03.52,0:00:04.85,Default,,0,0,0,,Welcome to Finance with {\c&H0007C1FF&}Mozno,{\c}
+Dialogue: 0,0:00:05.03,0:00:06.88,Default,,0,0,0,,main hoon Harshal Jain, aapka personal {\c&H0007C1FF&}CFO.{\c}
+Dialogue: 0,0:00:07.31,0:00:08.05,Default,,0,0,0,,Number 1:
+Dialogue: 0,0:00:08.09,0:00:10.10,Default,,0,0,0,,Minimum {\c&H0007C1FF&}PF{\c} balance {\c&H0007C1FF&}25%{\c} se
+Dialogue: 0,0:00:10.10,0:00:11.95,Default,,0,0,0,,ghatkar {\c&H0007C1FF&}10%{\c} kar diya gaya hai.
+Dialogue: 0,0:00:12.29,0:00:15.05,Default,,0,0,0,,Eligible balance agar {\c&H0007C1FF&}₹10L{\c} ka hai,
+Dialogue: 0,0:00:15.38,0:00:17.86,Default,,0,0,0,,pehle {\c&H0007C1FF&}₹7.5L{\c} withdraw kar sakte the,
+Dialogue: 0,0:00:18.06,0:00:19.92,Default,,0,0,0,,ab {\c&H0007C1FF&}₹9L{\c} tak withdraw paoge.
+Dialogue: 0,0:00:20.25,0:00:21.05,Default,,0,0,0,,Number {\c&H0007C1FF&}2:{\c}
+Dialogue: 0,0:00:21.12,0:00:23.47,Default,,0,0,0,,Job loss par final {\c&H0007C1FF&}PF{\c} settlement
+Dialogue: 0,0:00:23.70,0:00:24.75,Default,,0,0,0,,ab {\c&H0007C1FF&}12{\c} {\c&H0007C1FF&}months{\c} nahi,
+Dialogue: 0,0:00:25.08,0:00:27.65,Default,,0,0,0,,sirf {\c&H0007C1FF&}2{\c} {\c&H0007C1FF&}months{\c} waiting period hoga.
+Dialogue: 0,0:00:27.91,0:00:30.80,Default,,0,0,0,,Number 3, sabse bada change
+Dialogue: 0,0:00:30.80,0:00:33.11,Default,,0,0,0,,retirees ke liye: naya {\c&H0007C1FF&}SWP!{\c}
+Dialogue: 0,0:00:33.50,0:00:37.08,Default,,0,0,0,,{\c&H0007C1FF&}Retirement{\c} par poora paisa ek saath
+Dialogue: 0,0:00:37.33,0:00:39.50,Default,,0,0,0,,nikalne ke bajay monthly, quarterly
+Dialogue: 0,0:00:39.50,0:00:40.30,Default,,0,0,0,,ya half-yearly instalments lo.
+Dialogue: 0,0:00:40.30,0:00:42.20,Default,,0,0,0,,For example, {\c&H0007C1FF&}PF{\c} corpus {\c&H0007C1FF&}₹40L{\c} hai.
+Dialogue: 0,0:00:42.49,0:00:44.22,Default,,0,0,0,,{\c&H0007C1FF&}8.25%{\c} ke hisaab se
+Dialogue: 0,0:00:44.53,0:00:46.46,Default,,0,0,0,,saal ka interest lagbhag {\c&H0007C1FF&}₹3.3L.{\c}
+Dialogue: 0,0:00:46.70,0:00:49.33,Default,,0,0,0,,Matlab lagbhag {\c&H0007C1FF&}₹27,500{\c} monthly.
+Dialogue: 0,0:00:49.69,0:00:52.43,Default,,0,0,0,,Withdrawal sirf interest tak rakho,
+Dialogue: 0,0:00:52.43,0:00:54.94,Default,,0,0,0,,toh poora {\c&H0007C1FF&}₹40L{\c} corpus safe hoga,
+Dialogue: 0,0:00:55.21,0:00:57.83,Default,,0,0,0,,carry forward aur interest milta rahega.
+Dialogue: 0,0:00:58.10,0:01:00.30,Default,,0,0,0,,Board mein saare changes approve hain,
+Dialogue: 0,0:01:00.30,0:01:02.45,Default,,0,0,0,,par {\c&H0007C1FF&}Govt{\c} {\c&H0007C1FF&}Notification{\c} {\c&H0007C1FF&}pending{\c} hai.
+Dialogue: 0,0:01:02.70,0:01:04.35,Default,,0,0,0,,Toh aaj hi claim mat daal dena!
+Dialogue: 0,0:01:04.92,0:01:05.70,Default,,0,0,0,,Pro tip:
+Dialogue: 0,0:01:05.82,0:01:09.57,Default,,0,0,0,,Don't consider {\c&H0007C1FF&}PF{\c} an {\c&H0007C1FF&}emergency{\c} {\c&H0007C1FF&}fund.{\c}
+Dialogue: 0,0:01:09.80,0:01:12.10,Default,,0,0,0,,Aaj {\c&H0007C1FF&}₹1L{\c} {\c&H0007C1FF&}PF{\c} nikalte ho toh
+Dialogue: 0,0:01:12.10,0:01:14.40,Default,,0,0,0,,{\c&H0007C1FF&}15{\c} saal mein {\c&H0007C1FF&}₹3.27L{\c} kam hoga.
+Dialogue: 0,0:01:14.85,0:01:17.95,Default,,0,0,0,,Description mein aur {\c&H0007C1FF&}4{\c} changes hain.
+Dialogue: 0,0:01:18.41,0:01:20.10,Default,,0,0,0,,Send to someone near {\c&H0007C1FF&}retirement.{\c}
+Dialogue: 0,0:01:20.10,0:01:21.35,Default,,0,0,0,,See you in the next one! Tada!

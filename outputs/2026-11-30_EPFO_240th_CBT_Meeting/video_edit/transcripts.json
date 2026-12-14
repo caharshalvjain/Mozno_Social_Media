@@ -1,0 +1,236 @@
+{
+  "raw_whole_video.mp4": {
+    "audio_file": "d:\\Antigravity Agent\\Social Media Manager V2\\outputs\\2026-11-30_EPFO_240th_CBT_Meeting\\video_edit\\whole_audio.mp3",
+    "model_used": "gemini-3.1-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.4,
+        "text": "PF mein",
+        "notes": "good take"
+      },
+      {
+        "start": 0.4,
+        "end": 3.5,
+        "text": "PF nahi provident fund bolna chahiye na actually",
+        "notes": "good take"
+      },
+      {
+        "start": 3.5,
+        "end": 5.7,
+        "text": "Haan sahi bol rahe ho na barabar",
+        "notes": "good take"
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "text": "Provident fund mein teen naye changes hue hai chaliye samajhte hai",
+        "notes": "good take"
+      },
+      {
+        "start": 10.0,
+        "end": 13.8,
+        "text": "Welcome to finance with Mozno main hu Harshal Jain aapka personal CFO",
+        "notes": "good take"
+      },
+      {
+        "start": 14.3,
+        "end": 18.8,
+        "text": "Number one minimum PF balance 25% se ghat kar 10% kar diya gaya hai",
+        "notes": "good take"
+      },
+      {
+        "start": 18.8,
+        "end": 26.8,
+        "text": "Iska matlab aapka eligible balance agar 10 lakhs ka hai to pehle aap 7.5 lakhs tak withdraw kar sakte the but ab 9 lakh tak withdraw kar paoge",
+        "notes": "good take"
+      },
+      {
+        "start": 27.1,
+        "end": 34.6,
+        "text": "Number two job loss par final PF settlement ke liye ab 12 months nahi ya sirf aur sirf 2 months waiting period hoga",
+        "notes": "good take"
+      },
+      {
+        "start": 34.9,
+        "end": 37.6,
+        "text": "Number three sabse bada change retirees ke liye hai",
+        "notes": "good take"
+      },
+      {
+        "start": 37.6,
+        "end": 40.7,
+        "text": "Naya systematic withdrawal plan yani ki SWP",
+        "notes": "good take"
+      },
+      {
+        "start": 40.7,
+        "end": 46.5,
+        "text": "Retirement par pura paisa ek sath nikalne ke bajaye aap monthly quarterly half yearly installments le sakte ho",
+        "notes": "good take"
+      },
+      {
+        "start": 47.0,
+        "end": 53.8,
+        "text": "For example aapka 40 lakhs ka PF corpus hai 8.25% ke hisab se saal ka interest lagbhag 3 and a half lakhs ke aas paas hota hai",
+        "notes": "good take"
+      },
+      {
+        "start": 53.8,
+        "end": 58.1,
+        "text": "Matlab ki around 27500 ka aapka monthly withdrawal limit hai",
+        "notes": "good take"
+      },
+      {
+        "start": 58.1,
+        "end": 64.3,
+        "text": "To agar aap is limit tak agar withdraw karoge to aapka principal safely carry forward hoga aur us pe regular interest bhi banta rahega",
+        "notes": "good take"
+      },
+      {
+        "start": 64.8,
+        "end": 74.6,
+        "text": "Important baat ye hai board mein ye saare approve approve important baat ye hai ki board mein ye saare changes approve ho gaye hai but government notification abhi bhi pending hai to aaj hi jakar claim mat dal dena bhai",
+        "notes": "good take"
+      },
+      {
+        "start": 75.1,
+        "end": 78.4,
+        "text": "Pro tip ye hai don't consider your PF as an emergency fund",
+        "notes": "good take"
+      },
+      {
+        "start": 78.4,
+        "end": 84.7,
+        "text": "Agar aap 1 lakh ka PF nikalte ho to 15 saal mein lagbhag aapka 3.27 lakh ka principal kam ho jata hai",
+        "notes": "good take"
+      },
+      {
+        "start": 84.9,
+        "end": 88.3,
+        "text": "Description mein iske alawa aur bhi four changes diye gaye hai aapke liye",
+        "notes": "good take"
+      },
+      {
+        "start": 88.6,
+        "end": 91.7,
+        "text": "Send this reel to someone who is near retirement see you in the next one tada",
+        "notes": "good take"
+      }
+    ]
+  },
+  "raw_point_no_3.mp4": {
+    "audio_file": "d:\\Antigravity Agent\\Social Media Manager V2\\outputs\\2026-11-30_EPFO_240th_CBT_Meeting\\video_edit\\point3_audio.mp3",
+    "model_used": "gemini-2.5-flash",
+    "segments": [
+      {
+        "start": 1.999,
+        "end": 2.999,
+        "text": "Number three",
+        "notes": "good take"
+      },
+      {
+        "start": 2.999,
+        "end": 4.099,
+        "text": "sabse bada change",
+        "notes": "good take"
+      },
+      {
+        "start": 4.099,
+        "end": 4.979,
+        "text": "retirees ke liye",
+        "notes": "good take"
+      },
+      {
+        "start": 4.979,
+        "end": 6.809,
+        "text": "naya systematic withdrawal plan",
+        "notes": "good take"
+      },
+      {
+        "start": 6.809,
+        "end": 7.509,
+        "text": "yaani ki SWP.",
+        "notes": "good take"
+      },
+      {
+        "start": 7.509,
+        "end": 8.249,
+        "text": "Retirement par",
+        "notes": "good take"
+      },
+      {
+        "start": 8.249,
+        "end": 9.809,
+        "text": "pura paisa ek sath nikalne ke bajaye",
+        "notes": "good take"
+      },
+      {
+        "start": 9.809,
+        "end": 13.349,
+        "text": "aap monthly, quarterly ya half yearly installment mein ye nikal sakte ho.",
+        "notes": "good take"
+      },
+      {
+        "start": 13.349,
+        "end": 14.349,
+        "text": "For example,",
+        "notes": "good take"
+      },
+      {
+        "start": 14.349,
+        "end": 16.039,
+        "text": "aapka PF ka corpus hai 40 lakhs.",
+        "notes": "good take"
+      },
+      {
+        "start": 16.039,
+        "end": 20.309,
+        "text": "8.25% ke hisab se saal ka interest hota hai lagbhag 3.3 lakhs.",
+        "notes": "good take"
+      },
+      {
+        "start": 20.309,
+        "end": 23.299,
+        "text": "Matlab lagbhag 27500 monthly.",
+        "notes": "good take"
+      },
+      {
+        "start": 23.299,
+        "end": 26.399,
+        "text": "Agar aap apna withdrawal sirf interest tak limit rakhte ho,",
+        "notes": "good take"
+      },
+      {
+        "start": 26.399,
+        "end": 28.899,
+        "text": "to pura corpus 40 lakhs ka aapka safe hoga,",
+        "notes": "good take"
+      },
+      {
+        "start": 28.899,
+        "end": 31.709,
+        "text": "carry forward bhi hoga aur us pe aapko interest bhi milta rahega.",
+        "notes": "good take"
+      },
+      {
+        "start": 31.709,
+        "end": 34.999,
+        "text": "Important baat ye hai ki board mein ye to approve ho gaya hai,",
+        "notes": "good take"
+      },
+      {
+        "start": 34.999,
+        "end": 37.199,
+        "text": "lekin government notification still pending hai.",
+        "notes": "good take"
+      },
+      {
+        "start": 37.199,
+        "end": 40.099,
+        "text": "Ye wala point apan ne pichle video mein bhi aache se cover kiya hai.",
+        "notes": "good take"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "verification_round": 1,
+  "overall_status": "NEEDS_REVISION",
+  "checks": {
+    "completeness": {
+      "status": "PASS",
+      "missing_items": []
+    },
+    "lla_style": {
+      "status": "PASS",
+      "violations": []
+    },
+    "mozno_brand": {
+      "status": "FAIL",
+      "violations": [
+        "Mozno Shield Watermark opacity is set to 20% in the guidelines, but brand rules strictly require 8% opacity to prevent algorithmic/platform visual interference.",
+        "Social handle @financewithmozno is positioned bottom-center at 85% opacity, but brand rules strictly require bottom-left position (x: 40, y: 1820) at 60% opacity."
+      ]
+    },
+    "sebi_compliance": {
+      "status": "FAIL",
+      "violations": [
+        "SEBI Disclaimer font size is set to 18px in the guidelines, but SEBI regulatory compliance strictly requires a font size of 24px or higher on a 1080px canvas for legibility.",
+        "The SEBI registered investment advisor badge is not explicitly timestamped for its fade-in during the STAKE beat (0:03-0:08) at the bottom-center bar."
+      ]
+    },
+    "technical": {
+      "status": "PASS",
+      "violations": []
+    },
+    "audio": {
+      "status": "PASS",
+      "violations": []
+    }
+  },
+  "pending_changes": [
+    {
+      "category": "MOZNO_BRAND",
+      "issue": "Watermark Opacity Deviation",
+      "location": "SECTION C: BRAND ASSET PLACEMENT RULES (Rule 1)",
+      "required_fix": "Change Mozno Shield Watermark opacity from 20% to exactly 8%."
+    },
+    {
+      "category": "MOZNO_BRAND",
+      "issue": "Social Handle Positioning & Opacity Deviation",
+      "location": "SECTION C: BRAND ASSET PLACEMENT RULES (Rule 2)",
+      "required_fix": "Reposition @financewithmozno handle to bottom-left (x: 40, y: 1820) and decrease opacity from 85% to exactly 60%."
+    },
+    {
+      "category": "SEBI_COMPLIANCE",
+      "issue": "SEBI Disclaimer Font Size Legibility",
+      "location": "SECTION D: TECHNICAL EXPORT SPECIFICATIONS & SECTION B: BEAT 5",
+      "required_fix": "Increase compliance overlay font size from 18px to exactly 24px."
+    },
+    {
+      "category": "SEBI_COMPLIANCE",
+      "issue": "Explicit SEBI Registered Badge Timestamp",
+      "location": "SECTION B: BEAT 2 (STAKE)",
+      "required_fix": "Explicitly timestamp and map the 'SEBI Registered Investment Advisor' badge to fade in at Frame 120-150 (bottom-center bar, Poppins, 24px, Off-White on semi-transparent black bar)."
+    }
+  ],
+  "notes": "VideoEditor must receive this report, apply these four precise changes to campaigns/active/video_editing_guidelines.md, and then re-trigger the EditVerifier audit to proceed to Phase 5."
+}

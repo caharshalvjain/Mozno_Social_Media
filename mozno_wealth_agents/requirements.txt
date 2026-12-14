@@ -1,0 +1,15 @@
+crewai
+langchain-google-genai
+langchain-community
+python-dotenv
+tavily-python
+apify-client
+elevenlabs
+requests
+tqdm
+playwright
+pydub
+opencv-python
+numpy
+scipy
+langchain-openai

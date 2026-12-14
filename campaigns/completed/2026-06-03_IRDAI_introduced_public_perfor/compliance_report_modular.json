@@ -1,0 +1,41 @@
+{
+  "review_date": "2026-06-02T13:24:19.799986",
+  "files_reviewed": [
+    {
+      "file": "video_script.md",
+      "status": "NEEDS_REVISION",
+      "issues": [
+        "SEBI Compliance: The statement 'Trading se paisa banana ab bhool jao!' makes a definitive and absolute claim about market outcomes, which is prohibited for a SEBI-registered advisory. It could be seen as misleading or fear-mongering.",
+        "SEBI Compliance: The statement 'unka returns 20 se 45 basis points tak gir jayega!' is an explicit prediction of future performance/returns. SEBI regulations prohibit such definitive statements about future market movements or fund performance, even in a hypothetical context, as they can be construed as assured returns/losses.",
+        "SEBI Compliance: The statement 'Yeh transaction tax chupke se aapke returns ko compound hone se rok raha hai.' is also a definitive prediction of a negative impact on returns, implying certainty where market risks exist.",
+        "Mozno Brand Consistency (Color Palette): The script specifies 'Champagne Gold (#C5A059)' for accents/keywords. The Mozno Brand Book clearly mandates 'Amber Yellow (#FFC107)' as the accent color. These are distinct colors, violating brand guidelines.",
+        "Mozno Brand Consistency (Color Palette): The primary brand color, 'Jade Green (#009677 or #0D9568)', is designated for logos, CTAs, key UI elements, and headings, but is not mentioned for usage in the video's color theme, which exclusively uses dark tones and a non-compliant accent color.",
+        "Mozno Brand Consistency (Typography): The script instructs 'Headlines in Playfair Display Bold' and 'Data/Captions in Poppins SemiBold'. The Mozno Brand Book explicitly states that the primary typeface is a 'sans-serif (geometric sans-serif)' similar to Inter, DM Sans, or Outfit, to be used across ALL brand communications (headings, body text, captions). 'Playfair Display' is a serif font, and using two different font families (one being serif) violates the core typography guidelines.",
+        "Mozno Brand Consistency (Tone of Voice): While aiming for engagement, phrases like 'bhool jao!', 'seedha neeche jayega!', and 'Chupke se aapka paisa tax mein chala gaya' are overly dramatic and sensational. This deviates from the required 'Professional', 'Expert', and 'Clear' tone for a 'personal CFO' offering institutional-grade guidance."
+      ],
+      "corrections_needed": [
+        "SEBI Compliance: Rephrase the hook 'Trading se paisa banana ab bhool jao!' to a question or a less definitive statement, e.g., 'Kya trading se paisa banana ab aur mushkil hone wala hai?' or 'Budget 2026 ke STT hike ka trading par kya asar hoga?'",
+        "SEBI Compliance: Modify all statements predicting future returns or losses. For 'unka returns 20 se 45 basis points tak gir jayega!', change to 'unka returns 20 se 45 basis points tak prabhavit ho sakta hai' or 'unke returns par 20 se 45 basis points ka asar aa sakta hai.' Similarly, for 'Yeh transaction tax chupke se aapke returns ko compound hone se rok raha hai', change to 'Yeh transaction tax aapke returns ki compounding par asar daal sakta hai.' Always use cautious language indicating potential impact rather than certainty.",
+        "Mozno Brand Consistency (Color Palette): Replace 'Champagne Gold (#C5A059)' with the specified 'Amber Yellow (#FFC107)' for all accent elements and keywords. Also, integrate 'Jade Green (#009677 or #0D9568)' as per brand guidelines for key UI elements or primary highlight colors.",
+        "Mozno Brand Consistency (Typography): Implement a single geometric sans-serif font family (e.g., Inter, DM Sans, or Outfit) for all text elements. Use appropriate weights (Bold for headlines, SemiBold for data/captions, Regular for disclaimers) within this single family, replacing 'Playfair Display' and 'Poppins'.",
+        "Mozno Brand Consistency (Tone of Voice): Review and rephrase dramatic or sensational language to ensure the tone remains consistently 'Professional', 'Expert', and 'Clear'. For example, 'returns ab seedha neeche jayega!' could be 'returns par dabav aa sakta hai' or 'returns mein kami dekhne ko mil sakti hai'. Ensure that the expert analysis is presented objectively."
+      ]
+    },
+    {
+      "file": "video_editing_guidelines.md",
+      "status": "NEEDS_REVISION",
+      "issues": [
+        "SEBI Compliance (Return Projections): The statement 'unka returns 20 se 45 basis points tak gir jayega!' presents a specific impact on returns as a definitive fact rather than a projection or estimate, which could be misconstrued as an assured outcome.",
+        "SEBI Compliance (Disclaimer Specificity): While a general disclaimer is present, given the specific mention of 'Arbitrage Mutual Funds' and 'Balanced Advantage Funds', it would be more compliant to include a disclaimer explicitly covering mutual fund investments or broaden the existing one to be more comprehensive for these products.",
+        "Brand Consistency (Color - Disclaimer Text): The SEBI Legal Disclaimer text color is specified as '#CCCCCC', which deviates from the instructed brand text color of '#F5F0E8'."
+      ],
+      "corrections_needed": [
+        "Modify the statement 'unka returns 20 se 45 basis points tak gir jayega!' to explicitly indicate it is an estimate or projection, for example, 'unka returns *anumanit roop se* 20 se 45 basis points tak gir sakta hai!' or 'unka returns *lagbhag* 20 se 45 basis points tak gir jayega, *joki bazar jokhimon ke adheen hai*'.",
+        "Update the 'SEBI Legal Disclaimer' text to explicitly mention mutual funds, for example: '*Investment in mutual funds and securities market are subject to market risks. Read all scheme related documents carefully before investing.*' (or similar phrasing covering mutual funds).",
+        "Change the color of the 'SEBI Legal Disclaimer' text from '#CCCCCC' to '#F5F0E8' to align with the specified brand text color."
+      ]
+    }
+  ],
+  "overall_status": "NEEDS_REVISION",
+  "sebi_compliant": false
+}

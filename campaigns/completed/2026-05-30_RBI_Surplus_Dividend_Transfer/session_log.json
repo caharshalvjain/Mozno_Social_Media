@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-05-30T18:06:29+05:30",
+  "topic": "RBI Surplus Dividend Transfer of 2.87 Lakh Cr & G-Sec Yield Play",
+  "formats_generated": [
+    "Video (Short-Form vertical MP4)",
+    "LinkedIn Post",
+    "SEO Blog Post",
+    "Carousel Copy"
+  ],
+  "human_revisions_count": 2,
+  "compliance_issues_found": [
+    "Disclaimer font size too small (18px specified, 24px required)",
+    "Social handle incorrect (@the_awareness_initiative specified, @financewithmozno required)",
+    "Watermark opacity too high (20% specified, 8% required)",
+    "SEBI Registered Advisor badge mapping missing frames"
+  ],
+  "final_status": "PUBLISHED"
+}

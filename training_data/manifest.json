@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-05-30T02:50:00+0530",
+  "total_files_processed": 3,
+  "total_original_size_bytes": 2179183,
+  "total_markdown_size_bytes": 71758,
+  "total_estimated_tokens": 17488,
+  "notes": "All files successfully processed. Mozno Brand Book was an image-based PDF — visually extracted via page-by-page OCR review.",
+  "files": [
+    {
+      "original_filename": "Short Form Script.docx",
+      "original_path": "scripts/Short Form Script.docx",
+      "markdown_filename": "Short Form Script.md",
+      "markdown_path": "scripts/Short Form Script.md",
+      "original_size_bytes": 29932,
+      "markdown_size_bytes": 14190,
+      "token_estimate": 3436,
+      "category": "scripts",
+      "status": "success"
+    },
+    {
+      "original_filename": "Written linkedin Scripts.docx",
+      "original_path": "scripts/Written linkedin Scripts.docx",
+      "markdown_filename": "Written linkedin Scripts.md",
+      "markdown_path": "scripts/Written linkedin Scripts.md",
+      "original_size_bytes": 38650,
+      "markdown_size_bytes": 51443,
+      "token_estimate": 12546,
+      "category": "scripts",
+      "status": "success"
+    },
+    {
+      "original_filename": "Mozno Brand Book.pdf",
+      "original_path": "brand_guidelines/Mozno Brand Book.pdf",
+      "markdown_filename": "Mozno Brand Book.md",
+      "markdown_path": "brand_guidelines/Mozno Brand Book.md",
+      "original_size_bytes": 2110601,
+      "markdown_size_bytes": 6125,
+      "token_estimate": 1506,
+      "category": "brand_guidelines",
+      "status": "success",
+      "note": "Image-based PDF (7 pages) — visually extracted via page-by-page review. Includes logo specs, color palette (hex/RGB/CMYK/HSL), typography, imagery, brand voice, and aesthetic guidelines."
+    }
+  ]
+}

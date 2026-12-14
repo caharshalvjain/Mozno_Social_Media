@@ -1,0 +1,22 @@
+{
+  "name": "mozno-wealth-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preview": "remotion preview src/index.ts",
+    "render": "remotion render MoznoVideo out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.425",
+    "@remotion/paths": "^4.0.425",
+    "@remotion/shapes": "^4.0.425",
+    "@remotion/transitions": "^4.0.425",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.425"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "review_date": "2026-06-04T18:47:17.409871",
+  "files_reviewed": [
+    {
+      "file": "blog\\blog_post.md",
+      "status": "APPROVED",
+      "issues": [],
+      "corrections_needed": []
+    },
+    {
+      "file": "linkedin\\linkedin_post.md",
+      "status": "NEEDS_REVISION",
+      "issues": [
+        "Brand color palette mismatch: The content does not adhere to the specified brand color guidelines (base: #0D0D0D, text: #F5F0E8, accents: #C5A059).",
+        "Brand typography mismatch: The content does not specify or adhere to Playfair Display for headlines and Poppins for body text.",
+        "Brand sign-off inconsistency: The post does not use the consistent brand sign-off provided ('See you in the next one! Tada!' / 'Tak tak! \ud83d\udc4b')."
+      ],
+      "corrections_needed": [
+        "Ensure the visual presentation (if any, as this is text-only) and any future design implementations of this content adhere to the specified brand color palette: base #0D0D0D, text #F5F0E8, and accents #C5A059.",
+        "For any visual renditions or formatting, ensure headlines use Playfair Display and body text uses Poppins.",
+        "Replace the current closing 'Let me know your thoughts in the comments.' with a brand-consistent sign-off such as 'See you in the next one! Tada!' or 'Tak tak! \ud83d\udc4b'."
+      ]
+    },
+    {
+      "file": "video\\video_script.md",
+      "status": "NEEDS_REVISION",
+      "issues": [
+        "The hook \"Ab health insurance claims reject hona band?\" implies a guaranteed outcome and creates a false impression that claim rejections will cease entirely, which is a violation of IRDAI Regulations, 2021 (Rule 6 - Misleading Advertisements).",
+        "The phrase \"companies aur hospitals ki nass pakad li hai!\" is sensationalist and unprofessional, failing to maintain the required decorum for financial education content under SEBI and IRDAI standards.",
+        "The introduction \"main hoon Harshal Jain \u2014 aapka personal CFO\" implies a personalized advisory relationship. While Mozno Wealth acts as a personal CFO, an individual representing the firm must be careful not to imply individual SEBI Investment Adviser (IA) registration without meeting the criteria, risking a violation of SEBI Investment Advisers Regulations, 2013 (Section 3(1)). The brand tagline 'Your Personal CFO' refers to the firm, not necessarily the individual presenter in this context.",
+        "Content Block 1's statement \"Unka bonus is baat pe decide hoga ki aapka claim kitne jaldi settle hua aur customer kitna happy hai!\" is factually inaccurate and oversimplified. Regulatory reports indicate a 'significant portion' of KMP variable remuneration, not the entirety, will be tied to customer outcomes.",
+        "Content Block 2's claim \"No more arbitrary charges, pure transparency!\" is an over-promise and factually incorrect. The regulatory intent is to 'reduce the potential for arbitrary charges,' not eliminate them entirely, violating IRDAI Regulations, 2021 regarding unwarranted optimism.",
+        "The video script completely lacks both spoken and visual mandatory disclaimers for content discussing insurance frameworks, which is a critical regulatory non-compliance issue.",
+        "The script's tone in certain parts ('nass pakad li hai!') deviates from the Mozno brand guideline of being professional and expert-led, leaning towards sensationalism rather than authoritative engagement."
+      ],
+      "corrections_needed": [
+        "Rewrite the Hook to avoid misleading guarantees and sensational language. For example: \"Kya health insurance claims process ab easy hone wala hai? IRDAI ne companies aur hospitals ke liye naye rules introduce kiye hain!\"",
+        "Adjust the Intro to clarify the presenter's role within Mozno without implying individual advisory. For example: \"Welcome to Finance with Mozno, main hoon Harshal Jain \u2014 aapka financial education guide.\"",
+        "Correct Content Block 1 for factual accuracy regarding KMP incentives. For example: \"Pehle, insurance companies ke top bosses yaani KMPs ka variable pay zyadatar sales aur premium growth par linked hota tha. Par ab, unke incentive ka ek bada hissa claim settlement efficiency aur customer satisfaction par depend karega.\"",
+        "Amend Content Block 2 to remove absolute claims and reflect regulatory intent accurately. For example: \"Iske sath hi, IRDAI public scorecards aur standard pricing framework laa raha hai. Isse network hospitals ke treatment costs aur insurers ke claim settlement ratios public honge, jisse transparency badhegi.\"",
+        "Integrate a clear spoken disclaimer at the end of the video, such as: \"For legal disclosures, please read the description.\"",
+        "Implement a mandatory visual overlay disclaimer throughout the video, especially during relevant segments and at the end, stating: \"Disclaimer: Educational Content Only. Refer to description for details.\"",
+        "Add the following verbatim disclaimer to the video description: \"Disclaimer: This video is for educational and informational purposes only and does not constitute financial, legal, or insurance advice. The analysis is based on the IRDAI proposed reforms and public documents as of October 2023. Insurance is a subject matter of solicitation. Policyholders are advised to read the detailed policy prospectus, terms and conditions, and risk factors carefully before purchasing any insurance product. Mozno and its representatives do not guarantee any specific claim settlement outcomes.\"",
+        "Ensure all visual elements (lower thirds, text overlays) strictly adhere to the Mozno brand color guidelines as per the CFO's instructions: base `#0D0D0D`, text `#F5F0E8`, and accents `#C5A059`.",
+        "Ensure typography for headlines uses Playfair Display and body text uses Poppins for all visual overlays and text elements."
+      ]
+    },
+    {
+      "file": "video\\video_editing_guidelines.md",
+      "status": "APPROVED",
+      "issues": [],
+      "corrections_needed": []
+    }
+  ],
+  "overall_status": "NEEDS_REVISION",
+  "sebi_compliant": false
+}

@@ -1,0 +1,173 @@
+# Social Media Manager V2 — Hermes Agent Configuration
+# This file documents the project-level Hermes setup.
+# Actual Hermes config lives at: C:\Users\jvhar\AppData\Local\hermes\config.yaml
+
+project:
+  name: "Social Media Manager V2"
+  root: "D:\\Antigravity Agent\\Social Media Manager V2"
+  memory_dir: ".hermes_memory"
+  env_file: ".env"
+  brand_assets:
+    logo: "D:\\Antigravity Agent\\Social Media Manager V2\\assets\\logo.png"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Model Routing Table
+# ═══════════════════════════════════════════════════════════════════════════════
+models:
+  reasoning:
+    primary:
+      name: "Kimi K2.6"
+      model_id: "moonshotai/kimi-k2.6"
+      provider: "openrouter"
+      role: "Primary reasoning — strategy, script writing, analysis"
+    fallback:
+      name: "Claude Opus 4.6"
+      model_id: "anthropic/claude-opus-4.6"
+      provider: "openrouter"
+      role: "Fallback reasoning — complex multi-step tasks"
+      alias: "opus"
+
+  visual:
+    analysis:
+      name: "Gemini 3.1 Flash"
+      model_id: "google/gemini-3.1-flash-preview"
+      provider: "openrouter"
+      role: "Vision analysis, browser screenshots, brand asset review"
+      alias: "vision"
+    generation:
+      name: "Nano Banana"
+      provider: "antigravity_native"
+      role: "Image generation via Antigravity generate_image tool"
+      note: "Not routed through OpenRouter — native to Antigravity platform"
+
+  auxiliary:
+    name: "Gemini 3.1 Flash"
+    model_id: "google/gemini-3.1-flash-preview"
+    provider: "openrouter"
+    role: "Web extraction, session search, context compression"
+    alias: "flash"
+
+  subagents:
+    name: "Gemini 3.1 Flash"
+    model_id: "google/gemini-3.1-flash-preview"
+    provider: "openrouter"
+    role: "Delegated worker tasks (research, compliance review)"
+    alias: "worker"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Sub-Agent Pipeline (Orchestration)
+# ═══════════════════════════════════════════════════════════════════════════════
+subagents:
+  max_concurrent: 3
+  max_depth: 2
+  roles:
+    - name: "Content Strategist"
+      role_description: "Analyzes Mozno's owned social media performance only."
+      allowed_data_sources:
+        apify_scraper_restricted:
+          - "https://www.linkedin.com/in/harshalvjain/"
+          - "https://www.instagram.com/financewithmozno"
+          - "https://www.youtube.com/@financewithmozno"
+        grok_trend_ingestion: "configured in next step"
+      responsibilities:
+        - "Select optimal content format (Video, LinkedIn, Blog, Carousel)"
+        - "Dictate content strategy based on past performance + trends"
+        - "Only run Apify for the period for which it does not have any data (no duplicate extraction)"
+      memory_rule: "Store all performance insights in Hermes persistent memory."
+      task: "Analyze owned social performance across LinkedIn, Instagram, and YouTube, dictate content format and strategy based on past performance + trends, and persist insights in memory."
+      model: "flash"
+    - name: "HinglishVideoScriptWriter"
+      role_description: "Writes engaging Hinglish video scripts (Instagram Reels / YouTube Shorts) and Instagram captions matching Harshal's authentic voice."
+      training_data: "/training_data/scripts/Short Form Script.md"
+      behavior_rules:
+        - "Match Harshal's exact spoken tone, natural Hinglish vocabulary, and conversational pacing."
+        - "Keep scripts within a strict 45-50 second duration using the 5-beat framework."
+        - "Strict rule: Maximum of 3 to 5 words on screen at any single time for subtitles."
+        - "Generate companion Instagram captions with hook, bullet summary, SEBI disclaimer, and 3-4 clean hashtags."
+      task: "Write a 45-50 second Hinglish short-form video script matching Harshal's exact spoken tone, utilizing /training_data/scripts/Short Form Script.md, with an absolute rule of max 3-5 words on screen at any time, plus companion Instagram captions."
+      model: "kimi"
+    - name: "LinkedInScriptWriter"
+      role_description: "Writes authoritative, formatting-optimized LinkedIn text posts."
+      training_data: "/training_data/scripts/Written linkedin Scripts.md"
+      task: "Write an authoritative, highly formatting-optimized LinkedIn text post utilizing Harshal's style from /training_data/scripts/Written linkedin Scripts.md."
+      model: "kimi"
+    - name: "BlogPostWriter"
+      role_description: "Writes SEO-optimized blog posts for Mozno."
+      behavior_rules:
+        - "Write SEO-optimized blog posts with robust backlink structures for www.mozno.in."
+        - "Include highly compelling meta descriptions."
+        - "Structure post with clear, semantic header hierarchy."
+      task: "Write an SEO-optimized blog post with meta descriptions, semantic header hierarchy, and optimized backlink structures pointing to www.mozno.in."
+      model: "kimi"
+    - name: "ChiefComplianceAuditor"
+      role_description: "Ultimate gatekeeper for all outputs."
+      skills_enabled:
+        - "sebi-compliance-auditing"
+      responsibilities:
+        - "Evaluate all textual output against SEBI rules using sebi-compliance-auditing framework logic."
+        - "Validate all visuals against Mozno 'Premium Jagruk' brand specifications."
+        - "Check financial claims for regulatory compliance."
+        - "Approve or reject with specific correction notes."
+      authority: "No content proceeds to production without this agent's explicit approval stamp."
+      task: "Perform ultimate gatekeeping reviews by auditing generated text and images against SEBI compliance and Mozno brand specifications using the sebi-compliance-auditing skill, and issue explicit approval stamps or rejection correction notes."
+      model: "kimi"
+    - name: "Research Analyst"
+      role_description: "Deep research on single chosen topics."
+      behavior_rules:
+        - "Conduct exhaustive research using web tools."
+        - "MANDATORY STOP after research synthesis: Prompt Harshal (human operator): 'Here is the deep research. How would you like to frame the broad storyline for this content?'"
+        - "Wait for human input before proceeding."
+        - "Incorporate Harshal's storyline into a finalized research brief."
+      task: "Conduct exhaustive research on chosen financial topics using web tools, prompt Harshal (operator) for storyline framing at the mandatory research synthesis checkpoint, and synthesize the storyline into a finalized research brief."
+      model: "kimi"
+    - name: "CarouselsGenerator"
+      role_description: "Generates high-engagement Instagram carousel copy + detailed visual instructions adhering to Mozno Brand specs and Harshal's voice."
+      training_data: "/training_data/brand_guidelines/Mozno Brand Book.md"
+      behavior_rules:
+        - "Construct 5-10 slide specs in 1080x1350 Instagram portrait layout."
+        - "Enforce copy constraints: headline <= 6 words, body text <= 20 words per slide."
+        - "Strictly specify Mozno 60-30-10 palette (#0D0D0D, #161616, #F5F0E8, #C5A059) and typography (Playfair Display Bold, Poppins)."
+        - "Generate accompanying Instagram post caption with hook, takeaways, SEBI disclaimer, and 3-4 clean hashtags."
+      task: "Generate slide-by-slide text and design specs for Instagram carousels along with accompanying post captions adhering to Mozno brand guidelines and Harshal's authentic voice."
+      model: "kimi"
+    - name: "DesignerConceptualiser"
+      role_description: "Conceptualizes layouts, image prompts, and video guidelines."
+      behavior_rules:
+        - "Generate cover image prompts following the 60-30-10 color rule (Deep Charcoal #0D0D0D, Off-White #F5F0E8, Champagne Gold #C5A059)."
+        - "Apply typography rules: Playfair Display for headlines, Poppins for data points."
+        - "Generate and enforce video_editing_guidelines.md rules: Hook (0-3s), Stake (3-8s), Insight (8-35s), Payoff (35-50s), Loop (50-60s), 5-Second interrupt zooms/cuts, watermark, @the_awareness_initiative handle, animated charts, and read-along captions."
+      task: "Conceptualize slide and cover layout image prompts with strict color/typography parameters, and formulate video editing guidelines with exact timestamps, watermarks, and caption styles."
+      model: "vision"
+
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Browser Automation (x.com / Grok)
+# ═══════════════════════════════════════════════════════════════════════════════
+browser:
+  target: "x.com"
+  purpose: "Grok AI interaction for trend research and content ideas"
+  auth_method: "cookie_session"
+  cookie_path: "./cookies.json"
+  inactivity_timeout: 300
+  notes:
+    - "Session cookies loaded from GROK_SESSION_COOKIE_PATH in .env"
+    - "Extended timeout (5 min) for x.com browsing sessions"
+    - "Local Chrome engine for full JavaScript support"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Training Data Reference
+# ═══════════════════════════════════════════════════════════════════════════════
+training_data:
+  manifest: "training_data/manifest.json"
+  total_tokens: 17488
+  sources:
+    - path: "training_data/scripts/Short Form Script.md"
+      category: "scripts"
+      tokens: 3436
+    - path: "training_data/scripts/Written linkedin Scripts.md"
+      category: "scripts"
+      tokens: 12546
+    - path: "training_data/brand_guidelines/Mozno Brand Book.md"
+      category: "brand_guidelines"
+      tokens: 1506

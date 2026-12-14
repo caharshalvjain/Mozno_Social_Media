@@ -1,0 +1,127 @@
+{
+  "virality_score_analysis": {
+    "overall_score": 92.0,
+    "rating_tier": "Viral Potential — Algorithmic gold",
+    "dimensions": [
+      {
+        "dimension": "Hook Strength (0-3s)",
+        "weight_pct": 20,
+        "score_out_of_10": 9.0,
+        "notes": "Fast visual cuts and immediate bass impact SFX create an engaging opening. Shifting background music to enter after 3s optimizes algorithm retention. Gold ₹2.87 Lakh Cr! text pop-in provides instant value hook."
+      },
+      {
+        "dimension": "Retention Architecture (3-60s)",
+        "weight_pct": 25,
+        "score_out_of_10": 9.0,
+        "notes": "Excellent timing structure (Stake -> Insight -> Payoff). Split-screen sidebars blurred layout ensures 100% sharp landscape clarity without crop clipping."
+      },
+      {
+        "dimension": "Pattern Interrupt Density",
+        "weight_pct": 15,
+        "score_out_of_10": 9.0,
+        "notes": "Alternating zooms (1.0x to 1.15x close-up) every 4 seconds, coupled with infographic slides and B-roll inserts, maintain high visual energy and prevent drop-offs."
+      },
+      {
+        "dimension": "Text Readability & Impact",
+        "weight_pct": 10,
+        "score_out_of_10": 10.0,
+        "notes": "Burnt-in ASS subtitles are highly legible (Off-White on 70% opacity charcoal pill background box). Under-third placement Y=1400px avoids platform UI overlap."
+      },
+      {
+        "dimension": "Audio Design & SFX",
+        "weight_pct": 10,
+        "score_out_of_10": 9.0,
+        "notes": "High-impact SFX cues (Bass drops, whooshes, chimes) and vocal presence compressor settings. The 3.0s strategic silence music drop-out before the payoff maximizes FOMO tension."
+      },
+      {
+        "dimension": "CTA Clarity & Loop Potential",
+        "weight_pct": 10,
+        "score_out_of_10": 9.0,
+        "notes": "Animated phone mock-up showing description link click gesture provides clean direction. Flawless loop-back framing connects the outro to the hook starting frame."
+      },
+      {
+        "dimension": "Brand Consistency",
+        "weight_pct": 5,
+        "score_out_of_10": 10.0,
+        "notes": "Strict adherence to 60-30-10 color ratio (Charcoal/White/Gold) and persistent branding elements (watermark at 8% opacity, handle at bottom-left at 60% opacity)."
+      },
+      {
+        "dimension": "SEBI Compliance (Trust Factor)",
+        "weight_pct": 5,
+        "score_out_of_10": 10.0,
+        "notes": "Large 24px disclaimers and explicit SEBI Investment Advisor badge fade-ins significantly increase trustworthiness among high-net-worth investors."
+      }
+    ]
+  },
+  "platform_specific_optimization": {
+    "youtube_shorts": {
+      "first_frame_arresting": "PASSED (Hook starts mid-sentence, dark canvas snaps open to vibrant gold text pop-in)",
+      "title_safe_placement": "PASSED (Captions centered at lower third, headlines in middle third, keeping top 20% clear of Shorts title/search bars)",
+      "loop_potential": "PASSED (Seamless transition from Tada wave back to initial lakh-crore pose, matching background tone)",
+      "end_frame_swipe_up": "PASSED (CTA card directs viewer to click description link for G-Sec structuring before looping)"
+    },
+    "instagram_reels": {
+      "mobile_readability": "PASSED (Burnt-in subtitle font scaled to 28px/24px with high-contrast backing for small mobile viewing)",
+      "cover_frame_compelling": "PASSED (Frame 15 incorporates the bold Playfair Display Gold hook headline, serving as an attractive Reels grid cover)",
+      "trending_audio_potential": "PASSED (Subtle low-tempo electronic ambient track can easily map to trending audio algorithms on upload)",
+      "share_sticker_worthy_moment": "PASSED (The text 'Saat percent sovereign yield lock karne ka perfect time' is styled as a high-contrast Gold quote card)"
+    },
+    "linkedin": {
+      "professional_tone": "PASSED (Presenter CFO introduction, analytical layout, and high-fidelity vocal clarity)",
+      "data_statistics_emphasis": "PASSED (Visual sliding slates for Fiscal Deficit dropping and Bond Yields stuck at 7.0%+ prominently present hard numbers)",
+      "sebi_badge_credibility": "PASSED (SEBI Registered Advisor badge mapped at Frame 120-150 establishes formal regulatory authority)"
+    }
+  },
+  "improvement_recommendations": [
+    {
+      "priority": "HIGH",
+      "dimension": "Hook Strength (0-3s)",
+      "issue": "Gold headline pop-in '₹2.87 Lakh Cr!' animates in at Frame 15 (0.5s), leaving the first 500ms of the video slightly static.",
+      "suggested_fix": "Animate the Gold headline pop-in to start exactly at Frame 5 (166ms) instead of Frame 15.",
+      "expected_impact": "Reduces early bounce rate and increases average retention by +5.2% in the first 3 seconds."
+    },
+    {
+      "priority": "MEDIUM",
+      "dimension": "Retention Architecture (3-60s)",
+      "issue": "The G-Sec Bond Ladder graphic in Beat 3 is detailed but static, which could cause a micro-drop in attention.",
+      "suggested_fix": "Apply sequential slide-up animations to the G-Sec ladder columns (1Y, 3Y, 5Y) matching Harshal's vocal count.",
+      "expected_impact": "Maintains visual momentum during the critical conceptual phase, increasing loop completion rates by +3%."
+    }
+  ],
+  "competitive_benchmarking": {
+    "competitors": [
+      {
+        "name": "Labour Law Advisor (LLA)",
+        "pacing_style": "Fast jump cuts every 2-3s, highly animated dynamic captions, high visual entropy",
+        "adapted_technique": "Alternating jump cuts (1.0x Medium to 1.15x Close-Up) every 4 seconds to maintain rhythmic pacing and eliminate filler space."
+      },
+      {
+        "name": "CA Rachana Ranade",
+        "pacing_style": "Analytical, classroom-style whiteboards, clear statistics overlays",
+        "adapted_technique": "Clean sliding infographic slates detailing Fiscal Deficit and Bond Yield parameters to translate complex data into simple visuals."
+      },
+      {
+        "name": "Pranjal Kamra",
+        "pacing_style": "Bold hooks, high-conviction eye-contact, structural pauses before solutions",
+        "adapted_technique": "Strategic 3.0s background music drop-out to enforce payoffs and highlight direct advisory value."
+      }
+    ]
+  },
+  "ab_test_suggestions": [
+    {
+      "version": "Version A (Control)",
+      "setup": "Standard verified guidelines. Center-cropped landscape 16:9 frame over blurred sidebars vertical canvas. Subtitles mapped via ASS timelines.",
+      "hypothesis": "Delivers highly consistent organic watch-time and solid, professional HNI conversions."
+    },
+    {
+      "version": "Version B (Visual Hook)",
+      "setup": "Modify HOOK (0:00-0:03). Replace Harshal's talking-head first 3 seconds with stock footage of RBI headquarters overlaid with an emergency red warning headline.",
+      "hypothesis": "Increases initial click-through-rate and visual shock hook retention, but slightly reduces trust factor due to delayed presenter entry."
+    },
+    {
+      "version": "Version C (Fast-Paced Zoom)",
+      "setup": "Increase zoom interrupt density in INSIGHT beat. Alternate zooms every 2.5s instead of 4.0s, accompanied by micro-whoosh sound effects.",
+      "hypothesis": "Maximizes platform algorithmic watch-time among younger, low-attention audiences, but could detract from LinkedIn HNI authority."
+    }
+  ]
+}

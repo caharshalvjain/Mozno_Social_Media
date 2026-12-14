@@ -1,0 +1,214 @@
+{
+  "beats": [
+    {
+      "beat_name": "HOOK",
+      "time_range": "00:00 - 00:03",
+      "script_lines": [
+        "Do point aath saat lakh crore rupaye!"
+      ],
+      "emotion": "shock/curiosity",
+      "visual_instruction": "Medium close-up (1.15x zoom). Black screen snaps to presenter. Gold headline pop-in overlay: ₹2.87 Lakh Cr!",
+      "audio_instruction": "[SFX: Bass Impact] at 00:00. Music delayed (absolute silence of background track to optimize algorithm retention).",
+      "keywords": {
+        "primary": ["2.87 Lakh Crore"],
+        "secondary": ["rupaye"],
+        "emotional_trigger": ["Do point aath saat"],
+        "compliance_trigger": []
+      },
+      "b_roll": {
+        "type": "stock",
+        "duration_seconds": 3.0,
+        "transition_type": "hard cut",
+        "source_suggestion": "stock: Indian currency stacks or RBI Mumbai Headquarters"
+      },
+      "text_overlay": {
+        "text_to_display": "2.87 Lakh Crore!",
+        "font": "Playfair Display",
+        "color": "Champagne Gold",
+        "animation": "Pop-in",
+        "position": "Center",
+        "duration_seconds": 3.0
+      }
+    },
+    {
+      "beat_name": "STAKE",
+      "time_range": "00:03 - 00:08",
+      "script_lines": [
+        "Welcome to Finance with Mozno, mein hoon Harshal Jain, aapka personal CFO."
+      ],
+      "emotion": "trust/credibility",
+      "visual_instruction": "Cut to close-up (1.0x). Mozno Shield logo watermark fades in at top-right (20% opacity). `@financewithmozno` handle slides up bottom-center.",
+      "audio_instruction": "Premium ambient low-tempo music track enters at -18dB volume.",
+      "keywords": {
+        "primary": ["CFO"],
+        "secondary": ["Mozno", "personal"],
+        "emotional_trigger": ["Welcome", "personal CFO"],
+        "compliance_trigger": ["SEBI Registered Advisor"]
+      },
+      "b_roll": {
+        "type": "Harshal A-roll",
+        "duration_seconds": 5.0,
+        "transition_type": "hard cut",
+        "source_suggestion": "A-roll camera capture (OnePlus 13 sharp vertical framing)"
+      },
+      "text_overlay": {
+        "text_to_display": "Welcome to Mozno Wealth",
+        "font": "Poppins",
+        "color": "Off-White",
+        "animation": "Typewriter",
+        "position": "Bottom-third",
+        "duration_seconds": 5.0
+      }
+    },
+    {
+      "beat_name": "INSIGHT",
+      "time_range": "00:08 - 00:38",
+      "script_lines": [
+        "RBI ke iss record dividend transfer se logically kya hona chahiye tha? Fiscal deficit kam hona chahiye tha — aur bond yields ko down girna chahiye tha.",
+        "Taaki aapko saste loans milein. Matlab market ke yields ko drop hona tha.",
+        "Lekin reality? Sabse shocking part — bond yields abhi bhi saat percent ke upar hi hain!",
+        "Kyunki global wars, geopolitical clashes aur oil price shocks ne poore calculation ko badal diya hai.",
+        "Par aapse iska kya lena-dena? Mujhe sab se surprising yeh lag raha hai ke conservative investors ke liye ye ek lottery hai!"
+      ],
+      "emotion": "intrigue/rational analysis",
+      "visual_instruction": "Slide in flat-design infographic from 00:08-00:20 displaying 'Fiscal Deficit' with green downward arrow, switching to red upward arrow for 'Bond Yields > 7.0%'. From 00:20-00:32, overlay red-tinted geopolitical maps/oil barrels. Alternate crop zooms (1.0x to 1.15x) at 4-second caption breaks.",
+      "audio_instruction": "[SFX: Whoosh] at 00:15 (infographic transition). [SFX: Exploding Impact] at 00:20 (reality check). [SFX: Accrual Chime] at 00:35 (lottery realization). Music volume maintained at -18dB.",
+      "keywords": {
+        "primary": ["Fiscal Deficit", "Bond Yields", "7% G-Sec", "Lottery"],
+        "secondary": ["loans", "calculation", "investors"],
+        "emotional_trigger": ["logically", "Lekin reality?", "shocking part", "lottery!"],
+        "compliance_trigger": ["sovereign-backed", "G-Sec"]
+      },
+      "b_roll": {
+        "type": "animated chart / stock footage",
+        "duration_seconds": 30.0,
+        "transition_type": "zoom blur",
+        "source_suggestion": "animation: sliding slate fiscal deficit and G-Sec bond yields; stock: global geopolitical map, oil barrels"
+      },
+      "text_overlay_mapping": [
+        {
+          "text_to_display": "What should have happened?",
+          "font": "Playfair Display",
+          "color": "Off-White",
+          "animation": "Slide-up",
+          "position": "Center",
+          "duration_seconds": 7.0
+        },
+        {
+          "text_to_display": "Yields should have fallen",
+          "font": "Poppins",
+          "color": "Emerald",
+          "animation": "Pop-in",
+          "position": "Bottom-third",
+          "duration_seconds": 5.0
+        },
+        {
+          "text_to_display": "But yields are rising!",
+          "font": "Playfair Display",
+          "color": "Crimson",
+          "animation": "Punch Zoom",
+          "position": "Center",
+          "duration_seconds": 6.0
+        },
+        {
+          "text_to_display": "Driven by geopolitical wars",
+          "font": "Poppins",
+          "color": "Off-White",
+          "animation": "Slide-up",
+          "position": "Bottom-third",
+          "duration_seconds": 6.0
+        },
+        {
+          "text_to_display": "A lottery for you!",
+          "font": "Playfair Display",
+          "color": "Champagne Gold",
+          "animation": "Pop-in",
+          "position": "Center",
+          "duration_seconds": 6.0
+        }
+      ]
+    },
+    {
+      "beat_name": "PAYOFF",
+      "time_range": "00:38 - 00:44",
+      "script_lines": [
+        "Saat percent se zyada sovereign-backed G-Sec yield lock karne ka ye absolute perfect time hai!"
+      ],
+      "emotion": "conviction/FOMO",
+      "visual_instruction": "Transition to tight close-up (1.15x scale-zoom). Presenter speaks deliberately directly to the lens, emphasizing high sovereign-backed security.",
+      "audio_instruction": "[MUSIC DROP] at 00:38. Absolute silence of background music track for 3.0 seconds (00:38-00:41) to amplify vocal gravitas. Music slowly fades back in at 00:41.",
+      "keywords": {
+        "primary": ["sovereign-backed", "G-Sec yield"],
+        "secondary": ["perfect time", "lock karne ka"],
+        "emotional_trigger": ["absolute perfect time!"],
+        "compliance_trigger": ["sovereign-backed"]
+      },
+      "b_roll": {
+        "type": "Harshal A-roll close-up",
+        "duration_seconds": 6.0,
+        "transition_type": "hard cut",
+        "source_suggestion": "A-roll camera close-up feed (high face sharpness)"
+      },
+      "text_overlay": {
+        "text_to_display": "Lock in high yields",
+        "font": "Playfair Display",
+        "color": "Champagne Gold",
+        "animation": "Punch Zoom",
+        "position": "Center",
+        "duration_seconds": 6.0
+      }
+    },
+    {
+      "beat_name": "LOOP",
+      "time_range": "00:44 - 00:52",
+      "script_lines": [
+        "Is high-yielding trade ko kaise structure karna hai? Description mein diye gaye link par click kijiye aur humse connect kijiye.",
+        "See you in the next one! Tada!"
+      ],
+      "emotion": "urgency/connection",
+      "visual_instruction": "whip pan transition to outro title card at 00:44. Animate on-screen text link, phone mockup showing descriptions tap, and brand logo. Presenter smiles and waves at 00:50. Final frame loops seamlessly back to Hook start.",
+      "audio_instruction": "[SFX: Resolve Chime] at 00:44. Outro music volume swells to -12dB for closing impact.",
+      "keywords": {
+        "primary": ["structure", "connect"],
+        "secondary": ["description link", "click kijiye"],
+        "emotional_trigger": ["Tada!"],
+        "compliance_trigger": ["SEBI Registered Advisory"]
+      },
+      "b_roll": {
+        "type": "animated CTA screen",
+        "duration_seconds": 8.0,
+        "transition_type": "whip pan",
+        "source_suggestion": "animation: phone frame mock-up showcasing description link tap"
+      },
+      "text_overlay_mapping": [
+        {
+          "text_to_display": "Connect with us now",
+          "font": "Poppins",
+          "color": "Champagne Gold",
+          "animation": "Slide-up",
+          "position": "Bottom-third",
+          "duration_seconds": 6.0
+        },
+        {
+          "text_to_display": "See you! Tada!",
+          "font": "Playfair Display",
+          "color": "Off-White",
+          "animation": "Pop-in",
+          "position": "Center",
+          "duration_seconds": 2.0
+        }
+      ]
+    }
+  ],
+  "compliance_overlay_mapping": {
+    "timestamp_range": "00:46 - 00:52",
+    "minimum_duration_seconds": 6.0,
+    "disclaimer_text": "Mutual Fund and Government Securities investments are subject to market risks. Read all scheme-related documents carefully before investing. Mozno Wealth is a SEBI-registered advisory.",
+    "visual_formatting": {
+      "font": "Poppins Regular",
+      "color": "Off-White (#F5F0E8)",
+      "position": "Lower third overlay box",
+      "font_size": 18
+    }
+  }
+}

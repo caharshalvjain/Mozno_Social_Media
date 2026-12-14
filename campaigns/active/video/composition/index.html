@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Mozno Wealth Short-Form Video</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            width: 1080px;
+            height: 1920px;
+            background: #0D0D0D;
+            overflow: hidden;
+            position: relative;
+            color: #F5F0E8;
+        }
+        .background-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, #0F1D36 0%, #0A0A0A 100%);
+            z-index: 1;
+        }
+        
+        /* Presenter Video Window (Zoomable) */
+        .presenter-viewport {
+            position: absolute;
+            top: 20%;
+            left: 10%;
+            width: 80%;
+            height: 45%;
+            border: 2px solid #C5A059;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.6);
+            z-index: 5;
+            transition: transform 0.1s ease-out;
+        }
+        .presenter-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform-origin: center center;
+            transition: transform 0.1s ease-out;
+        }
+        
+        /* B-Roll Overlays (Google Veo Video or Imagen Ken Burns image) */
+        .broll-container {
+            position: absolute;
+            top: 20%;
+            left: 10%;
+            width: 80%;
+            height: 45%;
+            border-radius: 24px;
+            overflow: hidden;
+            z-index: 10;
+            display: none;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.7);
+        }
+        .broll-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .broll-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform-origin: center center;
+        }
+
+        /* Compliance Watermark & CTA Zone */
+        .shield-watermark {
+            position: absolute;
+            top: 60px;
+            right: 60px;
+            width: 90px;
+            height: 90px;
+            z-index: 100;
+            opacity: 0.25;
+        }
+        
+        /* Infographic Info Card */
+        .infographic-card {
+            position: absolute;
+            top: 67%;
+            left: 10%;
+            width: 80%;
+            height: 16%;
+            background: rgba(10, 22, 40, 0.85);
+            border: 1px solid rgba(197, 160, 89, 0.4);
+            border-radius: 20px;
+            padding: 24px;
+            z-index: 15;
+            backdrop-filter: blur(12px);
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+        }
+        .info-tag {
+            font-family: 'Inter', sans-serif;
+            font-size: 18px;
+            color: #C5A059;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+        .info-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            color: #F5F0E8;
+            margin-bottom: 4px;
+        }
+        .info-body {
+            font-size: 20px;
+            color: #A0A0A0;
+            line-height: 1.4;
+        }
+
+        /* Subtitles Box */
+        .caption-zone {
+            position: absolute;
+            top: 85%;
+            left: 10%;
+            width: 80%;
+            height: 9%;
+            z-index: 25;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .caption-box {
+            background: rgba(13, 13, 13, 0.8);
+            border: 1px solid rgba(197, 160, 89, 0.25);
+            border-radius: 18px;
+            padding: 12px 24px;
+            text-align: center;
+            width: 100%;
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .caption-text {
+            font-size: 34px;
+            line-height: 1.3;
+        }
+        .word-span {
+            font-family: 'Poppins', sans-serif;
+            color: #F5F0E8;
+            margin: 0 6px;
+            display: inline-block;
+            opacity: 0.65;
+            transition: all 0.1s ease;
+        }
+        .active-word {
+            color: #F5F0E8;
+            transform: scale(1.08);
+            opacity: 1;
+            font-weight: 600;
+        }
+        .previous-word {
+            opacity: 0.45;
+        }
+        .financial-glow {
+            color: #C5A059 !important;
+            text-shadow: 0 0 15px rgba(197, 160, 89, 0.8);
+        }
+        
+        /* Handles */
+        .handles-bar {
+            position: absolute;
+            bottom: 2%;
+            left: 10%;
+            width: 80%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+            border-top: 1px solid rgba(197, 160, 89, 0.15);
+            padding-top: 8px;
+        }
+        .handle-txt {
+            font-family: 'Inter', sans-serif;
+            font-size: 18px;
+            color: #C5A059;
+            letter-spacing: 1px;
+        }
+        .brand-txt {
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            color: #888888;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-canvas"></div>
+
+    <!-- Shield watermark pulsing -->
+    <svg class="shield-watermark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 5 L85 20 V50 C85 70 70 85 50 95 C30 85 15 70 15 50 V20 L50 5 Z" fill="none" stroke="#C5A059" stroke-width="4" />
+        <path d="M50 15 L75 26 V50 C75 65 65 77 50 85 C35 77 25 65 25 50 V26 L50 15 Z" fill="#C5A059" opacity="0.3" />
+        <text x="50" y="55" font-family="'Playfair Display', serif" font-size="22" font-weight="bold" fill="#C5A059" text-anchor="middle">M</text>
+    </svg>
+
+    <!-- Presenter Section -->
+    <div class="presenter-viewport">
+        <video class="presenter-video" id="presenter-el" src="raw_video.mp4" autoplay muted></video>
+    </div>
+
+    <!-- B-Roll Section -->
+    <div class="broll-container" id="broll-box">
+        <video class="broll-video" id="broll-vid" muted></video>
+        <img class="broll-image" id="broll-img" style="display:none;">
+    </div>
+
+    <!-- Infographic Section -->
+    <div class="infographic-card" id="info-card">
+        <div class="info-tag" id="info-tag">INSIGHT</div>
+        <div class="info-title" id="info-title">Strategic Metrics</div>
+        <div class="info-body" id="info-body">Details of SEBI's shift.</div>
+    </div>
+
+    <!-- Subtitles Section -->
+    <div class="caption-zone">
+        <div class="caption-box">
+            <p class="caption-text" id="caption-display"></p>
+        </div>
+    </div>
+
+    <!-- Bottom handles -->
+    <div class="handles-bar">
+        <span class="handle-txt">@the_awareness_initiative</span>
+        <span class="brand-txt">Mozno Wealth V2</span>
+    </div>
+
+    <script>
+        const zoomEvents = [];
+        const brollEvents = [];
+        const visualCards = [];
+        const captions = [{"start": 0.0, "end": 4.0, "text": "**Rupee depreciation ko tackle karne ke liye government ne ek kaafi positive aur tactical step uthaya hai"}, {"start": 4.0, "end": 8.0, "text": "Iska hamare market par kya impact hoga? Let\u2019s decode!**  **Welcome to Finance with Mozno, main hoon Harshal Jain \u2014 aapka personal CFO.**  Foreign investors ke liye ab G-Secs par ZERO Capital Gains Tax"}, {"start": 8.0, "end": 12.0, "text": "Foreign Portfolio Investors aur NRIs ke liye Indian Government Securities par lagne wala Short-Term aur Long-Term Capital Gains Tax ab poori tarah se khatam ho gaya hai"}, {"start": 12.0, "end": 16.0, "text": "Iska real-world impact kya hai?   Pehle, taxes ke baad foreign allocators ka net return kam ho jata tha"}, {"start": 16.0, "end": 20.0, "text": "Lekin ab, is zero-tax regime se unhe lagbhag **32 basis points** ka net yield boost milega"}, {"start": 20.0, "end": 24.0, "text": "Aur NRIs ke liye sabse badi raahat? Agar unka India mein sole income source sirf G-Secs ka interest hai \u2014 toh unhe ab India mein ITR file karne ka compliance headache bhi nahi jhelna padega"}, {"start": 24.0, "end": 28.0, "text": "Agar aap NRI hain, toh NRE account ke through is sovereign safety ka fayda utha sakte hain"}, {"start": 28.0, "end": 32.0, "text": "Aapko kya lagta hai, kya isse Rupee stabilize hoga? Comments mein batayein!  **See you in the next one \u2014 Tada!**"}];
+
+        const presenter = document.getElementById("presenter-el");
+        const brollBox = document.getElementById("broll-box");
+        const brollVid = document.getElementById("broll-vid");
+        const brollImg = document.getElementById("broll-img");
+        
+        const infoCard = document.getElementById("info-card");
+        const infoTag = document.getElementById("info-tag");
+        const infoTitle = document.getElementById("info-title");
+        const infoBody = document.getElementById("info-body");
+        
+        const captionDisplay = document.getElementById("caption-display");
+
+        // Financial terms list for glowing highlights
+        const glowKeywords = ["sebi", "capital", "gains", "tax", "ltcg", "stcg", "pms", "mutual", "fund", "hni", "portfolio", "leverage", "budget", "wealth", "rupees", "lakhs", "crores", "investor", "gst"];
+
+        function renderFrame(currentTime) {
+            // 1. Process Presenter Zooms
+            let currentZoom = 1.0;
+            for (let z of zoomEvents) {
+                if (currentTime >= z.start && currentTime <= z.end) {
+                    currentZoom = z.zoom;
+                    break;
+                }
+            }
+            presenter.style.transform = "scale(" + currentZoom + ")";
+
+            // 2. Process B-Roll Video/Image overlays
+            let activeBroll = null;
+            for (let b of brollEvents) {
+                if (currentTime >= b.start && currentTime <= b.end) {
+                    activeBroll = b;
+                    break;
+                }
+            }
+            
+            if (activeBroll) {
+                brollBox.style.display = "block";
+                if (activeBroll.type === "video") {
+                    brollVid.style.display = "block";
+                    brollImg.style.display = "none";
+                    if (brollVid.src !== activeBroll.src) {
+                        brollVid.src = activeBroll.src;
+                        brollVid.currentTime = currentTime - activeBroll.start;
+                        brollVid.play().catch(() => {});
+                    }
+                } else if (activeBroll.type === "image") {
+                    brollVid.style.display = "none";
+                    brollImg.style.display = "block";
+                    brollImg.src = activeBroll.src;
+                    
+                    // Ken Burns zoom/drift calculation
+                    const elapsed = currentTime - activeBroll.start;
+                    const duration = activeBroll.end - activeBroll.start;
+                    const pct = elapsed / duration;
+                    const kZoom = 1.0 + (pct * 0.15); // drift from 1.0x to 1.15x
+                    brollImg.style.transform = "scale(" + kZoom + ")";
+                }
+            } else {
+                brollBox.style.display = "none";
+                brollVid.src = "";
+            }
+
+            // 3. Process Visual Cards / Infographics
+            let activeCard = null;
+            for (let c of visualCards) {
+                if (currentTime >= c.start && currentTime <= c.end) {
+                    activeCard = c;
+                    break;
+                }
+            }
+            
+            if (activeCard) {
+                infoCard.style.display = "flex";
+                infoTag.innerText = activeCard.tag || "METRIC";
+                infoTitle.innerText = activeCard.title || "";
+                infoBody.innerText = activeCard.body || "";
+            } else {
+                infoCard.style.display = "none";
+            }
+
+            // 4. Process Captions / Subtitles Word Highlighter
+            const activeCap = captions.find(c => currentTime >= c.start && currentTime <= c.end);
+            if (activeCap) {
+                const words = activeCap.text.split(/\s+/);
+                const duration = activeCap.end - activeCap.start;
+                const progress = currentTime - activeCap.start;
+                const activeWordIndex = Math.min(Math.floor((progress / duration) * words.length), words.length - 1);
+                
+                // Keep to a 3-5 word viewport chunk
+                const chunkSize = 4;
+                const chunkIndex = Math.floor(activeWordIndex / chunkSize);
+                const startIdx = chunkIndex * chunkSize;
+                const endIdx = Math.min(startIdx + chunkSize, words.length);
+                
+                let html = "";
+                for (let idx = startIdx; idx < endIdx; idx++) {
+                    const word = words[idx];
+                    const cleanWord = word.replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"").toLowerCase();
+                    const isGlow = glowKeywords.includes(cleanWord);
+                    
+                    let classes = "word-span";
+                    if (idx === activeWordIndex) {
+                        classes += " active-word";
+                        if (isGlow) classes += " financial-glow";
+                    } else if (idx < activeWordIndex) {
+                        classes += " previous-word";
+                    }
+                    html += '<span class="' + classes + '">' + word + '</span> ';
+                }
+                captionDisplay.innerHTML = html;
+            } else {
+                captionDisplay.innerHTML = "";
+            }
+        }
+
+        // Hyperframes render stepper hook (frame accurate hook)
+        if (window.__hyperframes) {
+            window.__hyperframes.onRenderFrame = function(frameTime) {
+                presenter.currentTime = frameTime;
+                renderFrame(frameTime);
+            };
+        } else {
+            // Studio preview fallback loop
+            function localLoop() {
+                const t = presenter.currentTime;
+                renderFrame(t);
+                requestAnimationFrame(localLoop);
+            }
+            presenter.addEventListener("play", () => requestAnimationFrame(localLoop));
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+=== raw_whole_video.mp4 ===
+Size: 655,995,168 bytes | Duration: 92.276s
+Video: h264 | 2160x3840 | r_frame_rate=50/1 | avg_frame_rate=50/1 | pix_fmt=yuv420p | rotation=None
+Audio: aac | 44100 Hz | channels=2 (stereo) | bit_rate=128000
+Loudness:
+  [Parsed_volumedetect_1 @ 000002a2ffa3e580] mean_volume: -12.8 dB
+  [Parsed_volumedetect_1 @ 000002a2ffa3e580] max_volume: -2.1 dB
+Silence intervals (5 log lines):
+  + ... evel error; ffmpeg -i "$dir\raw_whole_video.mp4" -af "silencedetect=n ...
+  [Parsed_silencedetect_0 @ 000002a2ffa3fe00] silence_start: 5.620113
+  [Parsed_silencedetect_0 @ 000002a2ffa3fe00] silence_end: 6.847959 | silence_duration: 1.227846
+  [Parsed_silencedetect_0 @ 000002a2ffa3fe00] silence_start: 91.754512
+  [Parsed_silencedetect_0 @ 000002a2ffa3fe00] silence_end: 92.2761 | silence_duration: 0.521587
+
+=== raw_point_no_3.mp4 ===
+Size: 288,301,137 bytes | Duration: 40.728s
+Video: h264 | 2160x3840 | r_frame_rate=60/1 | avg_frame_rate=60/1 | pix_fmt=yuv420p | rotation=None
+Audio: aac | 44100 Hz | channels=2 (stereo) | bit_rate=128000
+Loudness:
+  [Parsed_volumedetect_1 @ 0000018c7c8dbf00] mean_volume: -12.7 dB
+  [Parsed_volumedetect_1 @ 0000018c7c8dbf00] max_volume: -2.2 dB
+Silence intervals (7 log lines):
+  + ... evel error; ffmpeg -i "$dir\raw_point_no_3.mp4" -af "silencedetect=no ...
+  [Parsed_silencedetect_0 @ 0000018c7c8dbdc0] silence_start: 0.487891
+  [Parsed_silencedetect_0 @ 0000018c7c8dbdc0] silence_end: 1.041179 | silence_duration: 0.553288
+  [Parsed_silencedetect_0 @ 0000018c7c8dbdc0] silence_start: 1.079796
+  [Parsed_silencedetect_0 @ 0000018c7c8dbdc0] silence_end: 1.458458 | silence_duration: 0.378662
+  [Parsed_silencedetect_0 @ 0000018c7c8dbdc0] silence_start: 40.020136
+  [Parsed_silencedetect_0 @ 0000018c7c8dbdc0] silence_end: 40.7278 | silence_duration: 0.707664
