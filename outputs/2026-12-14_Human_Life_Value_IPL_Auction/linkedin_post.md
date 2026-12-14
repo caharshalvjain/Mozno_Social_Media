@@ -6,7 +6,7 @@
 
 ---
 
-On 16 December in Goa, IPL 2027 franchises will bid ₹15–20 crore on individual players — not for what they earned last season, but for the **future runs, wickets, and economic value** they are expected to generate over the next cycle.
+On 16 December in Goa, IPL 2027 franchises will bid ₹15–20 crore on individual players — not for what they did last season, but for the **future runs, wickets, and economic value** they are expected to generate over the next cycle.
 
 In personal finance and wealth planning, that exact valuation principle is **Human Life Value (HLV)**.
 
