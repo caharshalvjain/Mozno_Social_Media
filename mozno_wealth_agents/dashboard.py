@@ -14,8 +14,7 @@ from transcriber import VideoTranscriber
 app = Flask(__name__)
 
 # Primary file paths
-WORKSPACE_DIR = r"D:\Antigravity Agent"
-AGENTS_DIR = os.path.join(WORKSPACE_DIR, 'mozno_wealth_agents')
+from paths import WORKSPACE_DIR, AGENTS_DIR
 STATE_FILE = os.path.join(AGENTS_DIR, 'config', 'campaign_state.json')
 
 def load_state():

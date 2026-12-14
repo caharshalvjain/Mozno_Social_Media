@@ -2,6 +2,7 @@ import os
 import json
 import requests
 import shutil
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 class SFXManager:
     """
@@ -9,7 +10,7 @@ class SFXManager:
     with a failsafe local fallback to the pre-downloaded whoosh.mp3.
     """
     def __init__(self):
-        self.workspace_dir = r"D:\Antigravity Agent\Social Media Manager V2"
+        self.workspace_dir = WORKSPACE_DIR
         self.sfx_dir = os.path.join(self.workspace_dir, "assets", "sfx")
         self.local_whoosh = os.path.join(self.workspace_dir, "assets", "whoosh.mp3")
         os.makedirs(self.sfx_dir, exist_ok=True)

@@ -3,6 +3,7 @@ import json
 import requests
 from datetime import datetime
 from quota_manager import QuotaManager
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 class PerformanceAuditor:
     """
@@ -13,7 +14,7 @@ class PerformanceAuditor:
         self.secrets = secrets or self._load_secrets()
         self.api_key = self.secrets.get("GEMINI_API_KEY")
         self.quota = QuotaManager()
-        self.memory_file = r"D:\Antigravity Agent\Social Media Manager V2\memories\MEMORY.md"
+        self.memory_file = os.path.join(WORKSPACE_DIR, "memories", "MEMORY.md")
         self.db_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'config', 'scraped_performance_db.json')
 
     def _load_secrets(self):

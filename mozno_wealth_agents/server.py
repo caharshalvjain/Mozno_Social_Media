@@ -29,10 +29,11 @@ from flask import Flask, jsonify, request, render_template, send_from_directory
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from orchestrator import MoznoOrchestrator
 from quota_manager import QuotaManager
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 # Global Paths for approval and memory distillation
-MEMORY_PATH = r"D:\Antigravity Agent\Social Media Manager V2\memories\MEMORY.md"
-COMPLETED_CAMPAIGNS_DIR = r"D:\Antigravity Agent\Social Media Manager V2\campaigns\completed"
+MEMORY_PATH = os.path.join(WORKSPACE_DIR, "memories", "MEMORY.md")
+COMPLETED_CAMPAIGNS_DIR = os.path.join(WORKSPACE_DIR, "campaigns", "completed")
 
 app = Flask(__name__, template_folder='templates', static_folder='static')
 
@@ -83,7 +84,7 @@ class AgentState:
             # Logging & Errors
             self.logs = []
             self.error = None
-            self.output_dir = r"D:\Antigravity Agent\Social Media Manager V2\campaigns\active"
+            self.output_dir = os.path.join(WORKSPACE_DIR, "campaigns", "active")
 
     def add_log(self, text):
         with self.lock:
@@ -141,7 +142,7 @@ agent_state = AgentState()
 
 def sync_performance_metrics():
     try:
-        db_path = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents\config\scraped_performance_db.json"
+        db_path = os.path.join(AGENTS_DIR, "config", "scraped_performance_db.json")
         if os.path.exists(db_path):
             with open(db_path, 'r', encoding='utf-8') as f:
                 db = json.load(f)
@@ -198,7 +199,11 @@ def sync_state_from_file():
                 comp = state.get("compliance_report", {})
                 agent_state.compliance_report = comp.get("violations", "")
                 
-                agent_state.output_dir = state.get("output_folder", agent_state.output_dir)
+                saved_output_dir = state.get("output_folder")
+                if saved_output_dir and not os.path.isabs(saved_output_dir):
+                    saved_output_dir = os.path.join(WORKSPACE_DIR, saved_output_dir)
+                if saved_output_dir and os.path.isdir(saved_output_dir):
+                    agent_state.output_dir = saved_output_dir
                 agent_state.user_insights = state.get("user_insights", "")
                 print("? Synced backend agent_state with campaign_state.json!")
         sync_performance_metrics()
@@ -443,7 +448,10 @@ def add_header(r):
 
 @app.route('/')
 def home():
-    return render_template('index.html')
+    return render_template(
+        'index.html',
+        default_raw_video_path=os.path.join(WORKSPACE_DIR, "assets", "video", "raw_video.mp4"),
+    )
 
 @app.route('/api/status', methods=['GET'])
 def get_status():
@@ -804,6 +812,8 @@ def compile_assets():
         
     data = request.json or {}
     raw_video = data.get("raw_video_path", "").strip()
+    if raw_video and not os.path.isabs(raw_video):
+        raw_video = os.path.join(WORKSPACE_DIR, raw_video)
     
     thread = threading.Thread(target=run_compile_thread, args=(raw_video,))
     thread.daemon = True
@@ -853,8 +863,8 @@ def submit_approval():
     # 2. Handle Action
     if action == "APPROVE":
         # Save final copies to training scripts before reset
-        master_scripts_dir = r"D:\Antigravity Agent\Social Media Manager V2\transfer_export"
-        training_scripts_dir = r"D:\Antigravity Agent\Social Media Manager V2\training_data\scripts"
+        master_scripts_dir = os.path.join(WORKSPACE_DIR, "transfer_export")
+        training_scripts_dir = os.path.join(WORKSPACE_DIR, "training_data", "scripts")
         topic = agent_state.selected_topic or "Completed Topic"
         
         if agent_state.video_script:
@@ -1081,7 +1091,7 @@ def scout_matrix():
 
 @app.route('/logo.png')
 def serve_logo():
-    assets_dir = r"D:\Antigravity Agent\Social Media Manager V2\assets"
+    assets_dir = os.path.join(WORKSPACE_DIR, "assets")
     return send_from_directory(assets_dir, 'logo.png')
 
 if __name__ == '__main__':

@@ -11,6 +11,7 @@ except (AttributeError, ValueError):
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from video_generator import VideoGenerator
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 def run_production():
     print("=" * 60)
@@ -20,8 +21,8 @@ def run_production():
     print("=" * 60)
 
     # 1. Paths
-    script_path = r"D:\Antigravity Agent\Social Media Manager V2\campaigns\active\video_script.md"
-    output_dir = r"D:\Antigravity Agent\Social Media Manager V2\assets\video"
+    script_path = os.path.join(WORKSPACE_DIR, "campaigns", "active", "video_script.md")
+    output_dir = os.path.join(WORKSPACE_DIR, "assets", "video")
     final_output_path = os.path.join(output_dir, "final_export.mp4")
 
     # 2. Extract script text from markdown (we want the spoken voiceover text)

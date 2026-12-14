@@ -5,18 +5,18 @@ import time
 import zipfile
 import xml.etree.ElementTree as ET
 from datetime import datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from paths import WORKSPACE_DIR, AGENTS_DIR
 import requests
 
 # Base paths
-WORKSPACE_DIR = r"D:\Antigravity Agent\Social Media Manager V2"
-AGENTS_DIR = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents"
 SECRETS_PATH = os.path.join(AGENTS_DIR, 'config', 'secrets.json')
 ACTIVE_DIR = os.path.join(WORKSPACE_DIR, 'campaigns', 'active')
 INPUT_RAW_PATH = os.path.join(ACTIVE_DIR, 'direct_input_raw.md')
 MANIFEST_PATH = os.path.join(ACTIVE_DIR, 'direct_input_manifest.json')
 SELECTED_JSON_PATH = os.path.join(ACTIVE_DIR, 'selected_outputs.json')
 
-sys.path.append(AGENTS_DIR)
 from quota_manager import QuotaManager
 
 # Ensure UTF-8 output for Windows console

@@ -174,7 +174,7 @@ class VideoTranscriber:
             print("   Extracting rough audio transcription from Gemini...")
             import time
             gemini_raw_transcript = None
-             for model_name in ['gemini-3.1-flash-lite']:
+            for model_name in ['gemini-3.1-flash-lite']:
                 success = False
                 backoff = 2
                 for attempt in range(3):

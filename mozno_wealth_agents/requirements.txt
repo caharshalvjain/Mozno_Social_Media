@@ -1,15 +1,32 @@
+# Web dashboard (server.py / dashboard.py)
+flask
+
+# Agents and LLM clients
 crewai
+google-genai
 langchain-google-genai
 langchain-community
-python-dotenv
+langchain-openai
+
+# Research / data sources
 tavily-python
 apify-client
-elevenlabs
 requests
-tqdm
-playwright
+
+# Documents and images
+pdfplumber
+pypdf
+Pillow
+
+# Audio / video
+elevenlabs
 pydub
+audioop-lts; python_version >= "3.13"  # pydub needs audioop, removed in Python 3.13
 opencv-python
 numpy
 scipy
-langchain-openai
+
+# Utilities
+python-dotenv
+tqdm
+playwright

@@ -5,10 +5,9 @@ import time
 import subprocess
 from datetime import datetime
 import requests
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 # Setup Paths
-WORKSPACE_DIR = r"D:\Antigravity Agent\Social Media Manager V2"
-AGENTS_DIR = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents"
 ACTIVE_DIR = os.path.join(WORKSPACE_DIR, "campaigns", "active")
 sys.path.append(AGENTS_DIR)
 
@@ -161,7 +160,7 @@ def main():
     print("? Phase 2: Agent Orchestration Validation...")
     
     # Test 2.1: Hermes Frame Memory
-    hermes_local_memory = r"D:\Antigravity Agent\Social Media Manager V2\memories\MEMORY.md"
+    hermes_local_memory = os.path.join(WORKSPACE_DIR, "memories", "MEMORY.md")
     if os.path.exists(hermes_local_memory):
         log_test("2. Hermes Orchestration", "2.1 Memory Path", "PASS", f"Local memory file is writable: {hermes_local_memory}", critical=True)
     else:
