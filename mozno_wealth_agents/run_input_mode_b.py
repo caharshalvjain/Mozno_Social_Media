@@ -136,13 +136,13 @@ TARGET AUDIENCE: {audience}
         with open(os.path.join(ACTIVE_DIR, 'direct_input_raw.md'), 'w', encoding='utf-8') as f:
             f.write(f"Topic: {topic_title}\nNiche: {niche}\n\n{research_notes}")
             
-        gen_script = os.path.join(ACTIVE_DIR, 'selective_generator.py')
+        gen_script = os.path.join(AGENTS_DIR, 'selective_generator.py')
         python_exe = sys.executable
         
         proc_gen = subprocess.run([python_exe, gen_script], capture_output=True, text=True)
         print(proc_gen.stdout)
         
-        audit_script = os.path.join(ACTIVE_DIR, 'run_compliance_review.py')
+        audit_script = os.path.join(AGENTS_DIR, 'run_compliance_review.py')
         print("? Triggering SEBI Compliance Auditing loop...")
         proc_audit = subprocess.run([python_exe, audit_script], capture_output=True, text=True)
         print(proc_audit.stdout)

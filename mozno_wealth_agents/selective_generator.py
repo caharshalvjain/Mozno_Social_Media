@@ -16,8 +16,8 @@ if sys.platform.startswith('win'):
 
 
 # Base directories
-WORKSPACE_DIR = r"D:\Antigravity Agent\Social Media Manager V2"
-AGENTS_DIR = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from paths import WORKSPACE_DIR, AGENTS_DIR
 SECRETS_PATH = os.path.join(AGENTS_DIR, 'config', 'secrets.json')
 MEMORY_PATH = r"C:\Users\jvhar\AppData\Local\hermes\memories\MEMORY.md"
 BRAND_BOOK_PATH = os.path.join(WORKSPACE_DIR, 'training_data', 'brand_guidelines', 'Mozno Brand Book.md')

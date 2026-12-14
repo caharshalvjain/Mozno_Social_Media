@@ -275,7 +275,7 @@ def main():
         print("\n? Triggering selective content generation...")
         import subprocess
         # Run selective_generator.py
-        gen_script = os.path.join(ACTIVE_DIR, 'selective_generator.py')
+        gen_script = os.path.join(AGENTS_DIR, 'selective_generator.py')
         python_exe = sys.executable
         
         proc_gen = subprocess.run([python_exe, gen_script], capture_output=True, text=True)
@@ -284,7 +284,7 @@ def main():
             print(f"?? Warnings during generation:\n{proc_gen.stderr}")
             
         # Run run_compliance_review.py
-        audit_script = os.path.join(ACTIVE_DIR, 'run_compliance_review.py')
+        audit_script = os.path.join(AGENTS_DIR, 'run_compliance_review.py')
         print("? Triggering SEBI Compliance Auditing loop...")
         proc_audit = subprocess.run([python_exe, audit_script], capture_output=True, text=True)
         print(proc_audit.stdout)
