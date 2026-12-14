@@ -5,8 +5,8 @@ import time
 
 
 # Setup paths to import ComplianceChecker
-WORKSPACE_DIR = r"D:\Antigravity Agent\Social Media Manager V2"
-AGENTS_DIR = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from paths import WORKSPACE_DIR, AGENTS_DIR
 sys.path.append(AGENTS_DIR)
 
 from compliance_checker import ComplianceChecker
