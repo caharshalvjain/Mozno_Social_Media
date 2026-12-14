@@ -23,6 +23,7 @@ from agents import MoznoAgents
 from hyperframe_compiler import HyperframeCompiler
 import video_cleaner
 from remotion_renderer import RemotionRenderer
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 class MoznoOrchestrator:
     """
@@ -36,10 +37,10 @@ class MoznoOrchestrator:
         self.has_key = self.api_key and self.api_key != "your_gemini_api_key_here"
         
         # Paths
-        self.workspace_dir = r"D:\Antigravity Agent\Social Media Manager V2"
+        self.workspace_dir = WORKSPACE_DIR
         self.agents_dir = os.path.join(self.workspace_dir, 'mozno_wealth_agents')
         self.state_file = os.path.join(self.agents_dir, 'config', 'campaign_state.json')
-        self.memory_file = r"D:\Antigravity Agent\Social Media Manager V2\memories\MEMORY.md"
+        self.memory_file = os.path.join(WORKSPACE_DIR, "memories", "MEMORY.md")
         self.training_scripts_dir = os.path.join(self.workspace_dir, 'transfer_export')
         self.video_training_path = os.path.join(self.training_scripts_dir, '02_all_reel_scripts.md')
         self.linkedin_training_path = os.path.join(self.training_scripts_dir, '03_all_linkedin_scripts.md')

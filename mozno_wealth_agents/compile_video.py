@@ -3,6 +3,7 @@ import sys
 import json
 import subprocess
 import traceback
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 try:
     sys.stdout.reconfigure(encoding='utf-8')
@@ -49,20 +50,20 @@ def compile_video():
     print("=" * 60)
 
     # 1. Configuration Paths
-    raw_video = r"D:\Antigravity Agent\Social Media Manager V2\assets\video\raw_video.mp4"
-    logo_path = r"D:\Antigravity Agent\Social Media Manager V2\assets\logo.png"
-    captions_json = r"D:\Antigravity Agent\Social Media Manager V2\assets\video\composition\captions.json"
-    output_video = r"D:\Antigravity Agent\Social Media Manager V2\assets\video\final_export.mp4"
+    raw_video = os.path.join(WORKSPACE_DIR, "assets", "video", "raw_video.mp4")
+    logo_path = os.path.join(WORKSPACE_DIR, "assets", "logo.png")
+    captions_json = os.path.join(WORKSPACE_DIR, "assets", "video", "composition", "captions.json")
+    output_video = os.path.join(WORKSPACE_DIR, "assets", "video", "final_export.mp4")
 
     # Assets & B-roll Image Paths
-    b1_path = r"D:\Antigravity Agent\Social Media Manager V2\assets\images\rbi_vault_broll.png"
-    b2_path = r"D:\Antigravity Agent\Social Media Manager V2\assets\images\bond_yield_broll.png"
-    b3_path = r"D:\Antigravity Agent\Social Media Manager V2\assets\images\oil_shock_broll.png"
-    b4_path = r"D:\Antigravity Agent\Social Media Manager V2\assets\images\gsec_bond_broll.png"
+    b1_path = os.path.join(WORKSPACE_DIR, "assets", "images", "rbi_vault_broll.png")
+    b2_path = os.path.join(WORKSPACE_DIR, "assets", "images", "bond_yield_broll.png")
+    b3_path = os.path.join(WORKSPACE_DIR, "assets", "images", "oil_shock_broll.png")
+    b4_path = os.path.join(WORKSPACE_DIR, "assets", "images", "gsec_bond_broll.png")
     
     # Sound & CTA End Card Paths
-    whoosh_path = r"D:\Antigravity Agent\Social Media Manager V2\assets\whoosh.mp3"
-    end_card_path = r"D:\Antigravity Agent\Social Media Manager V2\assets\images\mozno_end_card.png"
+    whoosh_path = os.path.join(WORKSPACE_DIR, "assets", "whoosh.mp3")
+    end_card_path = os.path.join(WORKSPACE_DIR, "assets", "images", "mozno_end_card.png")
 
     # Temporary files
     temp_ass = "temp_subtitle.ass"

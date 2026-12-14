@@ -2,6 +2,7 @@ import os
 import sys
 import json
 import requests
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 try:
     sys.stdout.reconfigure(encoding='utf-8')
@@ -15,7 +16,7 @@ def query_kimi_for_video():
 
     # 1. Fetch OpenRouter API Key
     # We will read it from the local .env in the project directory
-    env_path = r"D:\Antigravity Agent\Social Media Manager V2\.env"
+    env_path = os.path.join(WORKSPACE_DIR, ".env")
     api_key = None
     if os.path.exists(env_path):
         with open(env_path, 'r', encoding='utf-8') as f:
@@ -43,9 +44,9 @@ Write a robust, production-ready Python script named `compile_video.py` that wil
 
 ### Specifications:
 1. **Inputs:**
-   - Raw Video: `D:\\Antigravity Agent\\Social Media Manager V2\\assets\\video\\raw_video.mp4` (vertical video, 1080x1920 or similar).
-   - Logo: `D:\\Antigravity Agent\\Social Media Manager V2\\assets\\logo.png`
-   - Subtitles/Captions: Parse `D:\\Antigravity Agent\\Social Media Manager V2\\assets\\video\\composition\\captions.json` which has the structure:
+   - Raw Video: `{WORKSPACE}\\assets\\video\\raw_video.mp4` (vertical video, 1080x1920 or similar).
+   - Logo: `{WORKSPACE}\\assets\\logo.png`
+   - Subtitles/Captions: Parse `{WORKSPACE}\\assets\\video\\composition\\captions.json` which has the structure:
      `[{"start": 0.0, "end": 3.5, "text": "Do point aath saat..."}]`
      Convert this JSON programmatically into a temporary SubRip SRT file.
 2. **Video Editing Steps using FFmpeg Filters:**
@@ -55,7 +56,7 @@ Write a robust, production-ready Python script named `compile_video.py` that wil
    - **Alternating Zoom Cuts:** Apply alternating zooms (medium 1.0x to close-up 1.15x) every 4 seconds to eliminate filler pacing and add visual energy. (Hint: Use FFmpeg `zoompan` filter or split-and-concat timing filters, or simpler: apply zoom transitions at specific intervals).
    - **Color Grading:** Apply a premium warm, high-contrast color grade (e.g. using FFmpeg `eq` or `curves` filter to boost saturation and contrast slightly).
 3. **Outputs:**
-   - Compile the final vertical video to: `D:\\Antigravity Agent\\Social Media Manager V2\\assets\\video\\final_export.mp4`.
+   - Compile the final vertical video to: `{WORKSPACE}\\assets\\video\\final_export.mp4`.
 4. **Failsafe Rules:**
    - Ensure the script handles Windows backslashes in file paths correctly for FFmpeg (escape them or use forward slashes for the subtitles filter).
    - Output clean logs during execution.
@@ -75,7 +76,7 @@ Return ONLY the Python code block starting with ```python and ending with ```. D
         "model": "moonshotai/kimi-k2.6:free",
         "messages": [
             {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_prompt}
+            {"role": "user", "content": user_prompt.replace("{WORKSPACE}", WORKSPACE_DIR)}
         ],
         "temperature": 0.3
     }
@@ -98,7 +99,7 @@ Return ONLY the Python code block starting with ```python and ending with ```. D
             elif "```" in code_text:
                 code_text = code_text.split("```")[1].split("```")[0].strip()
                 
-            output_script_path = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents\compile_video.py"
+            output_script_path = os.path.join(AGENTS_DIR, "compile_video.py")
             with open(output_script_path, 'w', encoding='utf-8') as f:
                 f.write(code_text)
                 

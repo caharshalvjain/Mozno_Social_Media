@@ -3,6 +3,7 @@ import sys
 import json
 import shutil
 import traceback
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 try:
     sys.stdout.reconfigure(encoding='utf-8')
@@ -15,11 +16,11 @@ def complete_step7():
     print("=" * 60)
 
     # 1. Configured Paths
-    active_dir = r"D:\Antigravity Agent\Social Media Manager V2\campaigns\active"
-    master_scripts_dir = r"D:\Antigravity Agent\Social Media Manager V2\transfer_export"
-    scripts_dir = r"D:\Antigravity Agent\Social Media Manager V2\training_data\scripts"
-    memory_path = r"D:\Antigravity Agent\Social Media Manager V2\memories\MEMORY.md"
-    completed_parent = r"D:\Antigravity Agent\Social Media Manager V2\campaigns\completed"
+    active_dir = os.path.join(WORKSPACE_DIR, "campaigns", "active")
+    master_scripts_dir = os.path.join(WORKSPACE_DIR, "transfer_export")
+    scripts_dir = os.path.join(WORKSPACE_DIR, "training_data", "scripts")
+    memory_path = os.path.join(WORKSPACE_DIR, "memories", "MEMORY.md")
+    completed_parent = os.path.join(WORKSPACE_DIR, "campaigns", "completed")
     date_topic_name = "2026-05-30_RBI_Surplus_Dividend_Transfer"
     completed_dir = os.path.join(completed_parent, date_topic_name)
 

@@ -5,16 +5,16 @@ import time
 import requests
 from datetime import datetime
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from paths import WORKSPACE_DIR, AGENTS_DIR
+
 # Base Paths
-WORKSPACE_DIR = r"D:\Antigravity Agent\Social Media Manager V2"
-AGENTS_DIR = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents"
 SECRETS_PATH = os.path.join(AGENTS_DIR, 'config', 'secrets.json')
 ACTIVE_DIR = os.path.join(WORKSPACE_DIR, 'campaigns', 'active')
 SELECTED_JSON_PATH = os.path.join(ACTIVE_DIR, 'selected_outputs.json')
 COMPLIANCE_MODULAR_JSON = os.path.join(ACTIVE_DIR, 'compliance_report_modular.json')
 BRAND_BOOK_PATH = os.path.join(WORKSPACE_DIR, 'training_data', 'brand_guidelines', 'Mozno Brand Book.md')
 
-sys.path.append(AGENTS_DIR)
 from quota_manager import QuotaManager
 
 # Ensure UTF-8 output for Windows console

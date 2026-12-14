@@ -9,9 +9,18 @@ class GrokTrendIngestion:
     utilizing browser automation with cookie injection (cookies.json).
     """
     def __init__(self, project_root=None):
-        self.project_root = project_root or r"D:\Antigravity Agent\Social Media Manager V2"
+        # Repo root is two levels above hermes/modules/; override with MOZNO_WORKSPACE_DIR
+        default_root = os.environ.get("MOZNO_WORKSPACE_DIR") or os.path.dirname(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        )
+        self.project_root = project_root or default_root
         self.env_file = os.path.join(self.project_root, ".env")
-        self.memory_file = r"C:\Users\jvhar\AppData\Local\hermes\memories\MEMORY.md"
+        # Hermes keeps its memory under %LOCALAPPDATA%\hermes on Windows; fall back to ~/.hermes elsewhere
+        hermes_home = os.environ.get("HERMES_HOME") or (
+            os.path.join(os.environ["LOCALAPPDATA"], "hermes") if os.environ.get("LOCALAPPDATA")
+            else os.path.join(os.path.expanduser("~"), ".hermes")
+        )
+        self.memory_file = os.path.join(hermes_home, "memories", "MEMORY.md")
         self.output_file = os.path.join(self.project_root, "training_data", "grok_trends.json")
         self.secrets = self._load_env()
         

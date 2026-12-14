@@ -4,6 +4,7 @@ import json
 import subprocess
 from pydub import AudioSegment
 from sfx_manager import SFXManager
+from paths import WORKSPACE_DIR, AGENTS_DIR
 
 class HyperframeCompiler:
     """
@@ -11,7 +12,7 @@ class HyperframeCompiler:
     mixes background audio and SFX tracks, and invokes hyperframes CLI.
     """
     def __init__(self):
-        self.workspace_dir = r"D:\Antigravity Agent\Social Media Manager V2"
+        self.workspace_dir = WORKSPACE_DIR
         self.sfx_manager = SFXManager()
         self.default_bg_music = os.path.join(self.workspace_dir, "assets", "bg_music.mp3")
         # Ensure default bg music exists or create mock

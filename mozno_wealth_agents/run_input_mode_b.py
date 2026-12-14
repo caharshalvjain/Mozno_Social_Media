@@ -3,12 +3,12 @@ import sys
 import json
 import time
 from datetime import datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from paths import WORKSPACE_DIR, AGENTS_DIR
 import subprocess
 
 # Setup paths to import MoznoOrchestrator
-WORKSPACE_DIR = r"D:\Antigravity Agent\Social Media Manager V2"
-AGENTS_DIR = r"D:\Antigravity Agent\Social Media Manager V2\mozno_wealth_agents"
-sys.path.append(AGENTS_DIR)
 
 from orchestrator import MoznoOrchestrator
 
