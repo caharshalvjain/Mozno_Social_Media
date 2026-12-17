@@ -11,7 +11,7 @@
 
 ## Clean Spoken Script (Final — Teleprompter Ready)
 
-Agar kisi scammer ne aapko call karke ya fake link bhej kar aapse UPI ya OTP approve karwa liya — toh pehle bank seedha bol deta tha ki galti aapki thi, zero refund milega. Par 1 January 2027 se RBI yeh rule badal raha hai.
+New Year gift from RBI — agar kisi scammer ne aapko call karke ya fake link bhej kar aapse UPI ya OTP approve karwa liya, toh 1 January 2027 se ab aapko bhi refund mil sakta hai.
 
 Pehli baar, RBI sirf "unauthorized hacking" nahi, balki social engineering aur digital arrest jaise scams ko bhi cover kar raha hai.
 
@@ -23,6 +23,8 @@ Number 2: Reporting window 3 working days se badha kar 5 calendar days kar diya 
 
 Number 3: Bank ko domestic fraud complaints 45 days aur international 60 days ke andar resolve karni hongi — aur RBI ka MuleHunter AI ab fraud accounts ko real-time mein freeze kar raha hai.
 
+Par ek point of improvement abhi bhi hai: 1930 par fraud hone ke baad report toh ho jaata hai, par agar koi system aisa ho jahan log **potential fraud** numbers ya suspicious links ko pehle hi list aur flag kar sakein — toh scam hone se pehle hi logon ko bachaya ja sakta hai.
+
 Pro tip: Scam hote hi turant 1930 par call karo aur cybercrime.gov.in par report karo — jitni jaldi report karoge, recovery ke chances utne zyada honge.
 
 Yeh Reel save kar lo aur apne family WhatsApp group mein bhej do. See you in the next one! Tada!
@@ -33,12 +35,13 @@ Yeh Reel save kar lo aur apne family WhatsApp group mein bhej do. See you in the
 
 | Timestamp | Layout & Motion-Graphics UI Cards | Voiceover (Harshal) | Karaoke Subtitle Highlight |
 | :--- | :--- | :--- | :--- |
-| **00:00 – 00:09** | **[HOOK]** Split card: `Before: Shared OTP = Zero Refund` (crossed out) → **`1 Jan 2027: New RBI Scam Rules`** (Jade Green). | Agar kisi scammer ne aapko call karke ya fake link bhej kar aapse UPI ya OTP approve karwa liya — toh pehle bank seedha bol deta tha ki galti aapki thi, zero refund milega. Par 1 January 2027 se RBI yeh rule badal raha hai. | *1 January 2027 se RBI* |
+| **00:00 – 00:09** | **[HOOK]** Champagne Gold gift-tag card: **`NEW YEAR GIFT FROM RBI`** → `Before: Shared OTP = Zero Refund` (crossed out) → **`1 Jan 2027: Refund Possible`**. | New Year gift from RBI — agar kisi scammer ne aapko call karke ya fake link bhej kar aapse UPI ya OTP approve karwa liya, toh 1 January 2027 se ab aapko bhi refund mil sakta hai. | *New Year gift from RBI* |
 | **00:09 – 00:16** | **[CONTEXT]** Badge: **`Social Engineering & Digital Arrest Covered`**. | Pehli baar, RBI sirf "unauthorized hacking" nahi, balki social engineering aur digital arrest jaise scams ko bhi cover kar raha hai. Ismein teen bade badlaav aa rahe hain. | *social engineering* |
 | **00:16 – 00:31** | **[POINT 1 — COMPENSATION]** Calculator card: `Fraud ≤ ₹50,000` → **`85% of Loss or Max ₹25,000`** + Amber tag: `Once in a Lifetime`. | Number 1: Small-value fraud compensation. Agar aapke saath ₹50,000 tak ka digital fraud hota hai — bhale hi aapne galti se OTP share kiya ho — toh aapko net loss ka 85% ya maximum ₹25,000 tak ka refund mil sakta hai. Bas dhyan rakhiye, yeh benefit life mein sirf ek baar milta hai. | *maximum ₹25,000 tak ka refund* |
 | **00:31 – 00:40** | **[POINT 2 — 5-DAY WINDOW]** Timeline bar: `3 Working Days` → **`5 Calendar Days (Zero Liability)`**. | Number 2: Reporting window 3 working days se badha kar 5 calendar days kar diya gaya hai. Third-party breach ke case mein 5 din ke andar report karne par aapki zero liability hogi. | *5 calendar days* |
-| **00:40 – 00:50** | **[POINT 3 — RESOLUTION & AI]** Dual pills: **`45 Days Domestic · 60 Days Cross-Border`** + `MuleHunter.AI`. | Number 3: Bank ko domestic fraud complaints 45 days aur international 60 days ke andar resolve karni hongi — aur RBI ka MuleHunter AI ab fraud accounts ko real-time mein freeze kar raha hai. | *45 days* |
-| **00:50 – 01:00** | **[PRO TIP + OUTRO]** Zoom 1.15x. Red/Jade emergency pill: **`Dial 1930 · cybercrime.gov.in`**. Lower-third disclaimer (24px Poppins Regular): `"Educational content only. Subject to RBI framework terms & bank verification."` | Pro tip: Scam hote hi turant 1930 par call karo aur cybercrime.gov.in par report karo — jitni jaldi report karoge, recovery ke chances utne zyada honge. Yeh Reel save kar lo aur apne family WhatsApp group mein bhej do. See you in the next one! Tada! | *1930 par call karo* |
+| **00:40 – 00:48** | **[POINT 3 — RESOLUTION & AI]** Dual pills: **`45 Days Domestic · 60 Days Cross-Border`** + `MuleHunter.AI`. | Number 3: Bank ko domestic fraud complaints 45 days aur international 60 days ke andar resolve karni hongi — aur RBI ka MuleHunter AI ab fraud accounts ko real-time mein freeze kar raha hai. | *45 days* |
+| **00:48 – 00:56** | **[POINT OF IMPROVEMENT]** Amber callout card: `1930: Post-Fraud Reporting` → **`Need: Pre-Fraud Potential Scam Listing`**. | Par ek point of improvement abhi bhi hai: 1930 par fraud hone ke baad report toh ho jaata hai, par agar koi system aisa ho jahan log potential fraud numbers ya suspicious links ko pehle hi list aur flag kar sakein — toh scam hone se pehle hi logon ko bachaya ja sakta hai. | *potential fraud* |
+| **00:56 – 01:05** | **[PRO TIP + OUTRO]** Zoom 1.15x. Red/Jade emergency pill: **`Dial 1930 · cybercrime.gov.in`**. Lower-third disclaimer (24px Poppins Regular): `"Educational content only. Subject to RBI framework terms & bank verification."` | Pro tip: Scam hote hi turant 1930 par call karo aur cybercrime.gov.in par report karo — jitni jaldi report karoge, recovery ke chances utne zyada honge. Yeh Reel save kar lo aur apne family WhatsApp group mein bhej do. See you in the next one! Tada! | *1930 par call karo* |
 
 ---
 

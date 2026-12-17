@@ -11,7 +11,11 @@
 
 ## Clean Spoken Script (Final — Teleprompter Ready)
 
-January 2027 se agar aap ₹50 ki chai ya ₹300 ki grocery ke liye UPI karoge, toh aapke phone par bank ka SMS alert nahi aayega. Par ghabraiye mat — iska matlab yeh nahi ki aapka UPI band ho raha hai.
+**[00:00–00:04 VISUAL INTRO — Gemini-Generated 3–4 sec Video Clip: Person pays for chai via UPI, checks phone, panics when no bank SMS arrives.]**
+
+**[CUT TO HARSHAL]:** Dariye mat — aapka UPI band nahi ho raha hai.
+
+January 2027 se agar aap ₹50 ki chai ya ₹300 ki grocery ke liye UPI karoge, toh aapke phone par bank ka SMS alert nahi aayega. Par iska matlab yeh nahi ki koi technical glitch hai.
 
 Dekhiye, RBI ne SMS alert guidelines update kar di hain. Ab banks ke liye sirf ₹500 se upar ke electronic aur UPI transactions par hi instant SMS bhejna mandatory hai. ₹500 ya usse kam ke transactions par SMS bhejna ab optional ho gaya hai.
 
@@ -31,7 +35,8 @@ Yeh Reel apne parents aur family group mein zaroor share karo taaki woh SMS na a
 
 | Timestamp | Layout & Motion-Graphics UI Cards | Voiceover (Harshal) | Karaoke Subtitle Highlight |
 | :--- | :--- | :--- | :--- |
-| **00:00 – 00:08** | **[HOOK]** Phone notification mockup: `Paid ₹50 via UPI` → SMS inbox shows **`No SMS Received`** in Amber. | January 2027 se agar aap ₹50 ki chai ya ₹300 ki grocery ke liye UPI karoge, toh aapke phone par bank ka SMS alert nahi aayega. Par ghabraiye mat — iska matlab yeh nahi ki aapka UPI band ho raha hai. | *bank ka SMS alert nahi aayega* |
+| **00:00 – 00:04** | **[VISUAL HOOK — Gemini AI Video (3–4 sec)]** Roadside Indian chai stall, young customer scans UPI QR, pays ₹20, stares at phone SMS inbox (`No New SMS`), looks panicked. *Gemini Prompt: "Realistic 4-second vertical 9:16 video at an Indian roadside chai tapri, young professional pays via UPI on smartphone, waits for SMS alert, looks confused and panicked at empty SMS inbox, warm natural morning lighting."* | *(No voiceover — ambient chai stall SFX + notification silence)* | *(Visual Hook)* |
+| **00:04 – 00:10** | **[CUT TO HARSHAL]** Warm-lit talking head at desk + Jade Green pill: **`UPI Is Safe · Only SMS Rule Changed`**. | Dariye mat — aapka UPI band nahi ho raha hai. January 2027 se agar aap ₹50 ki chai ya ₹300 ki grocery ke liye UPI karoge, toh aapke phone par bank ka SMS alert nahi aayega. Par iska matlab yeh nahi ki koi technical glitch hai. | *aapka UPI band nahi ho raha* |
 | **00:08 – 00:18** | **[THE RBI RULE]** Off-White UI card: **`RBI Guideline Update`** → `> ₹500: Instant SMS Mandatory` (Jade Green) vs `≤ ₹500: SMS Optional` (Amber). | Dekhiye, RBI ne SMS alert guidelines update kar di hain. Ab banks ke liye sirf ₹500 se upar ke electronic aur UPI transactions par hi instant SMS bhejna mandatory hai. ₹500 ya usse kam ke transactions par SMS bhejna ab optional ho gaya hai. | *sirf ₹500 se upar* |
 | **00:18 – 00:28** | **[BANK TIMELINE]** Dual badges: **`HDFC Bank: 1 Jan 2027`** · **`ICICI Bank: 7 Jan 2027`**. | Isi ke chalte HDFC Bank 1 January 2027 se aur ICICI Bank 7 January 2027 se ₹500 tak ke transactions ke SMS alerts band kar rahe hain — aur baaki banks bhi yahi follow karne wale hain. | *1 January 2027* |
 | **00:28 – 00:40** | **[HOW TO TRACK]** 3 clean icons: `Free Email Alerts (All Amounts)` + `UPI App History` + `Bank Push Notifications`. | Par iska matlab yeh nahi ki aapko pata nahi chalega ki paisa kahan kata. RBI rules ke hisaab se banks ko aapke registered email par free email alerts abhi bhi bhejne honge — chahe transaction ₹10 ka hi kyun na ho. Saath hi aapki UPI app history aur mobile banking app ke push notifications pehle jaise kaam karte rahenge. | *free email alerts* |

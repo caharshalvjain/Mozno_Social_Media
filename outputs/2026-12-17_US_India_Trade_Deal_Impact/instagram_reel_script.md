@@ -1,9 +1,9 @@
-# Instagram Reel Script (FINAL): US–India Trade Deal & Its Economic Impact
+# Instagram Reel Script (FINAL): US–India Trade Deal — Pharma, Textiles, Auto & Your Portfolio
 
 * **Status:** Final Approved Script
-* **Topic:** US–India Interim Bilateral Trade Agreement (Dec 2026) & Sectoral Impact
+* **Topic:** US–India Interim Trade Agreement Impact (EBITDA Margins, Capex, Household Budget)
 * **Speaker:** CA Harshal Jain (Founder, Mozno Wealth)
-* **Target Duration:** ~55–60 seconds
+* **Target Duration:** ~80–85 seconds
 * **Format:** 9:16 Vertical Reel (1080×1920)
 * **Persistent Brand Assets:** Mozno Shield watermark top-right (8% opacity) | `@financewithmozno` bottom-left (60% opacity)
 
@@ -11,53 +11,61 @@
 
 ## Clean Spoken Script (Final — Teleprompter Ready)
 
-India aur US ke beech interim trade deal ki announcement ne markets aur exporters dono ko ek bada relief diya hai — par iska actual economic impact kya hoga? Aaiye 60 seconds mein samajhte hain.
+**[HOOK — 0–4 sec]**
+Agar aapke paas Pharma, Textiles ya Auto stocks hain… toh yeh 1 minute aapke liye hai.
 
-Modi aur Trump ki G20 talks ke baad announce hue is pact ke under, eligible Indian exports par US tariff around 17% par cap ho gaya hai — jo kai competing Asian countries ke muqable kaafi better hai. Dono countries ka target bilateral trade ko 2030 tak $500 billion tak le jaana hai.
+**[BLOCK 1: EXPORT MARGINS & STOCKS — 4–30 sec]**
+Pehla impact seedha companies ke **EBITDA margins** pe hai.
+Interim trade agreement mein US ne 50% tak ke tariffs ko ghata kar 18% pe la diya hai, aur 1,850 se zyada Indian products — lagbhag $16 billion ke exports — extra tariffs se exempt ho rahe hain. Jab landed cost kam hoti hai, toh **Textiles, Generic Pharma, Gems & Jewellery, aur Auto Parts** companies ki US sales aur profitability dono expand hone ke strong chances hain. Plus, auto parts aur aircraft components ko future Section 232 tariffs se bhi protection mili hai.
 
-Ab iske teen direct impacts dekhiye.
+**[BLOCK 2: RUPEE & CAPEX — 30–53 sec]**
+Doosra — **USD–INR aur India ka capex.**
+Exports badhne se dollar inflows strong honge, jo rupye ko support de sakte hain. Saath hi, India agle 5 saal mein US se $500 billion ke energy, aircraft, coking coal, aur data centre GPUs kharidne ka intent rakhta hai. Iska seedha matlab hai — capital goods, AI infrastructure, aur industrial supply chain mein heavy spending hone wali hai.
 
-Pehla: Export sectors ko clarity mili hai. Textiles, pharma, engineering goods aur specialty chemicals ke liye US sabse bada market hai — tariff uncertainty kam hone se order books aur margins dono stabilize honge.
+**[BLOCK 3: KITCHEN BUDGET — 53–67 sec]**
+Teesra — aur sabse important: aapke **household budget** ka protection.
+Dairy, wheat, rice, aur poultry ko government ne red line mein completely safe rakha hai. US se almonds, walnuts, apples, aur bourbon whisky sirf limited quotas mein aayenge — taaki domestic food inflation aur rural cash flows pe koi sudden shock na aaye.
 
-Doosra: Foreign Institutional Investors, yaani FIIs ka sentiment improve hota hai jab trade friction ghat-ta hai, jiska direct positive asar Indian equity markets aur Rupee par dikhta hai.
+**[TAKEAWAY & CTA — 67–85 sec]**
+Pro tip: Final legal approvals aur tariff schedules abhi pending hain. Isliye news dekh kar kal hi sector betting shuru mat kijiye — apne core diversified SIPs continue rakhiye, aur agle 2 quarters in export sectors ki actual earnings growth track kijiye.
 
-Teesra aur sabse zaroori catch: India ka merchandise trade deficit abhi bhi lagbhag $50 billion ke aas-paas hai, kyunki gold aur crude oil imports kaafi high hain. Toh yeh deal ek strong tailwind zaroor hai, par saari economic challenges ek raat mein khatam nahi hongi.
-
-Pro tip: Trade deal ki headline dekh kar kisi ek export stock mein FOMO buying mat kijiye — companies ke actual US revenue exposure aur margins check karke hi decision lein.
-
-Yeh Reel apne investor friend ke saath share kijiye aur comment mein bataiye aapko kaunsa sector sabse zyada benefit karta dikh raha hai. See you in the next one! Tada!
+Aapke portfolio mein kaun sa sector sabse zyada hai — Pharma, Textiles, ya Auto? Comments mein zaroor batao. See you in the next one! Tada!
 
 ---
 
-## Shot-by-Shot Cue Sheet (~55–60 Seconds)
+## Shot-by-Shot Cue Sheet (~80–85 Seconds)
 
 | Timestamp | Layout & Motion-Graphics UI Cards | Voiceover (Harshal) | Karaoke Subtitle Highlight |
 | :--- | :--- | :--- | :--- |
-| **00:00 – 00:08** | **[HOOK]** Dual-Card Split-Screen: India–US flags + Headline card: **`US–INDIA INTERIM TRADE DEAL`** · **`~17% Tariff Cap`** · **`$500B Target (2030)`**. | India aur US ke beech interim trade deal ki announcement ne markets aur exporters dono ko ek bada relief diya hai — par iska actual economic impact kya hoga? Aaiye 60 seconds mein samajhte hain. | *US–India interim trade deal* |
-| **00:08 – 00:19** | **[DEAL NUMBERS]** Off-White UI card: `Eligible Indian Exports: ~17% Cap` vs `Competitor Economies` + `$500B Bilateral Trade Goal`. | Modi aur Trump ki G20 talks ke baad announce hue is pact ke under, eligible Indian exports par US tariff around 17% par cap ho gaya hai — jo kai competing Asian countries ke muqable kaafi better hai. Dono countries ka target bilateral trade ko 2030 tak $500 billion tak le jaana hai. | *around 17% par cap* |
-| **00:19 – 00:31** | **[IMPACT 1 — EXPORTS]** Sector pills: `Textiles` · `Pharma` · `Engineering` · `Specialty Chemicals` → Jade Green: `Order & Margin Clarity`. | Ab iske teen direct impacts dekhiye. Pehla: Export sectors ko clarity mili hai. Textiles, pharma, engineering goods aur specialty chemicals ke liye US sabse bada market hai — tariff uncertainty kam hone se order books aur margins dono stabilize honge. | *Textiles, pharma, engineering* |
-| **00:31 – 00:39** | **[IMPACT 2 — FII & INR]** Flow arrow: `Lower Trade Friction` → `FII Sentiment ↑` → `Equities & INR Support`. | Doosra: Foreign Institutional Investors, yaani FIIs ka sentiment improve hota hai jab trade friction ghat-ta hai, jiska direct positive asar Indian equity markets aur Rupee par dikhta hai. | *FIIs ka sentiment* |
-| **00:39 – 00:50** | **[THE CATCH — DEFICIT]** Amber warning card: **`Trade Deficit: ~$50B`** (`High Gold & Crude Imports`). | Teesra aur sabse zaroori catch: India ka merchandise trade deficit abhi bhi lagbhag $50 billion ke aas-paas hai, kyunki gold aur crude oil imports kaafi high hain. Toh yeh deal ek strong tailwind zaroor hai, par saari economic challenges ek raat mein khatam nahi hongi. | *lagbhag $50 billion* |
-| **00:50 – 01:00** | **[PRO TIP + OUTRO]** Zoom 1.15x. Action pill: **`Avoid FOMO · Check US Revenue Share`**. Lower-third disclaimer (24px Poppins Regular): `"Educational content only. Not investment advice or stock recommendations."` | Pro tip: Trade deal ki headline dekh kar kisi ek export stock mein FOMO buying mat kijiye — companies ke actual US revenue exposure aur margins check karke hi decision lein. Yeh Reel apne investor friend ke saath share kijiye aur comment mein bataiye aapko kaunsa sector sabse zyada benefit karta dikh raha hai. See you in the next one! Tada! | *FOMO buying mat kijiye* |
+| **00:00 – 00:04** | **[HOOK]** Bold sector pills: **`PHARMA`** · **`TEXTILES`** · **`AUTO`** over US–India trade deal backdrop. | Agar aapke paas Pharma, Textiles ya Auto stocks hain… toh yeh 1 minute aapke liye hai. | *Pharma, Textiles ya Auto* |
+| **00:04 – 00:30** | **[BLOCK 1 — EBITDA MARGINS]** Off-White card: `US Tariffs: 50% → 18%` + **`1,850+ Products (~$16B) Exempt`**. Sector tags: `Textiles · Generic Pharma · Gems & Jewellery · Auto Parts` + Shield icon: `Section 232 Protection`. | Pehla impact seedha companies ke EBITDA margins pe hai. Interim trade agreement mein US ne 50% tak ke tariffs ko ghata kar 18% pe la diya hai, aur 1,850 se zyada Indian products — lagbhag $16 billion ke exports — extra tariffs se exempt ho rahe hain. Jab landed cost kam hoti hai, toh Textiles, Generic Pharma, Gems & Jewellery, aur Auto Parts companies ki US sales aur profitability dono expand hone ke strong chances hain. Plus, auto parts aur aircraft components ko future Section 232 tariffs se bhi protection mili hai. | *EBITDA margins* |
+| **00:30 – 00:53** | **[BLOCK 2 — RUPEE & CAPEX]** Split card: `Exports ↑ → Dollar Inflows ↑ → INR Support` + **`$500B 5-Yr Intent`**: `Energy · Aircraft · Coking Coal · Data Centre GPUs`. | Doosra — USD–INR aur India ka capex. Exports badhne se dollar inflows strong honge, jo rupye ko support de sakte hain. Saath hi, India agle 5 saal mein US se $500 billion ke energy, aircraft, coking coal, aur data centre GPUs kharidne ka intent rakhta hai. Iska seedha matlab hai — capital goods, AI infrastructure, aur industrial supply chain mein heavy spending hone wali hai. | *$500 billion* |
+| **00:53 – 01:07** | **[BLOCK 3 — HOUSEHOLD BUDGET]** Jade Green shield: **`Red Line Protected: Dairy · Wheat · Rice · Poultry`** + Amber pill: `Limited Quotas: Almonds, Walnuts, Apples, Bourbon`. | Teesra — aur sabse important: aapke household budget ka protection. Dairy, wheat, rice, aur poultry ko government ne red line mein completely safe rakha hai. US se almonds, walnuts, apples, aur bourbon whisky sirf limited quotas mein aayenge — taaki domestic food inflation aur rural cash flows pe koi sudden shock na aaye. | *household budget* |
+| **01:07 – 01:25** | **[PRO TIP + CTA]** Zoom 1.15x. Amber caution pill: **`Approvals Pending · Track 2 Qtrs Earnings`**. Lower-third disclaimer (24px Poppins Regular): `"Educational content only. Not investment advice or stock recommendations."` | Pro tip: Final legal approvals aur tariff schedules abhi pending hain. Isliye news dekh kar kal hi sector betting shuru mat kijiye — apne core diversified SIPs continue rakhiye, aur agle 2 quarters in export sectors ki actual earnings growth track kijiye. Aapke portfolio mein kaun sa sector sabse zyada hai — Pharma, Textiles, ya Auto? Comments mein zaroor batao. See you in the next one! Tada! | *core diversified SIPs continue rakhiye* |
 
 ---
 
 ## Companion Instagram Description (English Only)
 
-The **US–India Interim Bilateral Trade Agreement** announced in mid-December 2026 marks a significant step toward easing tariff uncertainty and scaling bilateral trade toward **$500 billion by 2030**.
+If you hold **Pharma, Textiles, or Auto** stocks, the **US–India Interim Trade Agreement** brings three key shifts to watch:
 
-**Key Highlights & Economic Impact:**
-• **Capped ~17% Tariff:** Eligible Indian exports face an effective US tariff cap of around **17%**, keeping India competitive against several rival exporting nations.
-• **Sectoral Tailwinds:** Export-heavy industries such as **textiles, pharmaceuticals, engineering goods, and specialty chemicals** gain clearer pricing and order visibility.
-• **Market & Currency Sentiment:** Reduced trade friction supports **FII sentiment** and offers near-term relief to the Indian Rupee.
-• **The Macro Reality Check:** India's merchandise trade deficit remains elevated near **$50 billion** (driven by heavy gold and crude oil imports), meaning macro pressures still require careful watching.
+1. **Export Margins & EBITDA:**
+   • US tariffs cut from up to **50% down to 18%**, with **1,850+ Indian products (~$16B in exports)** exempt from extra tariffs.
+   • **Textiles, Generic Pharma, Gems & Jewellery, and Auto Parts** stand to gain on landed cost and profitability, alongside **Section 232** protection on auto parts and aircraft components.
 
-**Investor Takeaway:**
-Avoid chasing headlines with FOMO. Evaluate individual companies on their actual US revenue share, order-book visibility, and margin resilience.
+2. **Rupee Support & $500B Capex Signal:**
+   • Stronger export dollar inflows support **USD–INR**.
+   • India's 5-year **$500B** purchase intent (energy, aircraft, coking coal, data centre GPUs) points to heavy spending across **capital goods, AI infrastructure, and industrial supply chains**.
 
-Which sector do you think benefits the most from this agreement? Drop your view below.
+3. **Household Budget Protection:**
+   • **Dairy, wheat, rice, and poultry** remain strictly protected in India's red line.
+   • US almonds, walnuts, apples, and bourbon whisky enter only under limited quotas — shielding domestic food inflation and rural cash flows.
+
+**Pro Tip:** Final legal approvals and tariff schedules are still pending. Avoid knee-jerk sector betting — stick to your core diversified SIPs and track actual earnings over the next 2 quarters.
+
+Which sector has the highest weight in your portfolio — **Pharma, Textiles, or Auto**? Tell us below.
 
 ---
-*Disclaimer: This content is for educational and informational purposes only and does not constitute investment advice or a recommendation to buy or sell any security. Securities market investments are subject to market risks.*
+*Disclaimer: This content is for educational and informational purposes only and does not constitute investment advice or a recommendation to buy or sell any security. Mutual Fund and securities investments are subject to market risks.*
 
-#FinanceWithMozno #USIndiaTradeDeal #IndianEconomy #StockMarketIndia #Exports #MacroEconomics #MoznoWealth
+#FinanceWithMozno #USIndiaTradeDeal #PharmaStocks #TextileStocks #AutoStocks #IndianEconomy #MoznoWealth

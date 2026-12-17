@@ -11,9 +11,9 @@
 
 ## Clean Spoken Script (Final — Teleprompter Ready)
 
-Agar aapne abhi tak apna Income Tax Return file nahi kiya, ya aapke paas US stocks aur ESOPs hain — toh 31 December 2026 aapke liye ek critical deadline hai. Miss kiya toh seedha ₹5,000 se ₹10 lakh tak ka nuksaan ho sakta hai.
+Kya aapke paas US stocks aur ESOPs hain? Toh end tak dekhiye, warna ₹10 lakh ka loss ho sakta hai.
 
-Teen cheezein aapko 31 December se pehle check karni hain.
+31 December 2026 aapke liye ek critical tax deadline hai — aur teen cheezein aapko isse pehle check karni hain.
 
 Number 1: Belated Return under Section 139(4). Agar aapne AY 2026–27 ki original due date miss kar di thi, toh 31 December aakhri mauka hai. Ismein ₹5,000 late fee aur unpaid tax par 1% per month interest lagta hai — aur 31 December ke baad aap sirf mehenga ITR-U hi file kar paoge.
 
@@ -31,8 +31,8 @@ Yeh Reel apne us dost ya colleague ko bhej do jiske paas US stocks ya ESOPs hain
 
 | Timestamp | Layout & Motion-Graphics UI Cards | Voiceover (Harshal) | Karaoke Subtitle Highlight |
 | :--- | :--- | :--- | :--- |
-| **00:00 – 00:08** | **[HOOK]** Calendar UI card flipping to **`31 DEC 2026`** in Amber + Red alert pill: **`₹5,000 to ₹10 Lakh Penalty Risk`**. | Agar aapne abhi tak apna Income Tax Return file nahi kiya, ya aapke paas US stocks aur ESOPs hain — toh 31 December 2026 aapke liye ek critical deadline hai. Miss kiya toh seedha ₹5,000 se ₹10 lakh tak ka nuksaan ho sakta hai. | *31 December 2026* |
-| **00:08 – 00:11** | **[TRANSITION]** Clean 3-row checklist card appears. | Teen cheezein aapko 31 December se pehle check karni hain. | *Teen cheezein* |
+| **00:00 – 00:08** | **[HOOK]** Calendar UI card flipping to **`31 DEC 2026`** in Amber + Red alert pill: **`US Stocks / ESOPs? ₹10 Lakh Loss Risk`**. | Kya aapke paas US stocks aur ESOPs hain? Toh end tak dekhiye, warna ₹10 lakh ka loss ho sakta hai. 31 December 2026 aapke liye ek critical tax deadline hai — aur teen cheezein aapko isse pehle check karni hain. | *₹10 lakh ka loss* |
+| **00:08 – 00:11** | **[TRANSITION]** Clean 3-row checklist card appears. | Pehli cheez — Belated Return. | *31 December* |
 | **00:11 – 00:24** | **[POINT 1 — BELATED ITR]** Off-White card: **`1. Belated Return · Sec 139(4)`** → `Late Fee: ₹5,000 (₹1,000 if income ≤ ₹5L)` + `1% / month Interest`. | Number 1: Belated Return under Section 139(4). Agar aapne AY 2026–27 ki original due date miss kar di thi, toh 31 December aakhri mauka hai. Ismein ₹5,000 late fee aur unpaid tax par 1% per month interest lagta hai — aur 31 December ke baad aap sirf mehenga ITR-U hi file kar paoge. | *₹5,000 late fee* |
 | **00:24 – 00:41** | **[POINT 2 — SCHEDULE FA]** Split card: `US Stocks · RSUs · Foreign Bank` → Red badge: **`Black Money Act: ₹10L / yr Penalty`** + `CRS Auto-Reporting`. | Number 2: Revised Return aur Foreign Asset Disclosure. Agar aapne ITR file kar diya hai par koi foreign bank account, US stock, ya RSU Schedule FA mein declare karna bhool gaye — toh turant revise kijiye. Under the Black Money Act, foreign asset chhupane par ₹10 lakh per year tak ki penalty lag sakti hai, aur CRS ke through Income Tax department ke paas saara data already aata hai. | *₹10 lakh per year tak ki penalty* |
 | **00:41 – 00:50** | **[POINT 3 — FAST-DS 2026]** Jade Green badge: **`FAST-DS 2026 · Final Date: 31 Dec`**. | Number 3: FAST-DS 2026. Agar kisi small taxpayer ke purane undeclared foreign assets reh gaye the, toh Government ki one-time disclosure scheme ki bhi aakhri date 31 December 2026 hai. | *31 December 2026* |
