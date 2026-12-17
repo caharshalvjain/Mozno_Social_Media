@@ -12,7 +12,7 @@
 
 ## 8 Hook Options (Pick 1 Before Shooting)
 
-### Hook 1 — The Live `1930` Audio Cold-Open (Recommended — Highest Retention)
+### Hook 1 — The Live `1930` Audio Cold-Open
 > **[Play 4-sec real audio clip from Call 8 (`1930-2611270735.mp3`, 01:23–01:32)]:**
 > *1930 Operator:* *"Lekin aapka koi financial fraud nahi hua hai na?"*
 > *Harshal:* *"Matlab police ka stand aisa hai ki jab fraud ho jayega tabhi hum report karenge?"*
@@ -21,7 +21,7 @@
 ### Hook 2 — Direct Policy / Contrarian Challenge Hook
 > "Cybercrime helpline 1930 par aapki complaint tab tak nahi li jaati jab tak aapke bank account se paisa kat na jaaye. Matlab scam pakadne ki samajhdari dikhai, toh scammer khuleaam agle victim ko call karega!"
 
-### Hook 3 — Personal Story + High-Stakes Rupee Hook
+### Hook 3 — Personal Story + High-Stakes Rupee Hook (Selected Hook)
 > "Pichle hafte 4 alag scammers ne mujhe call karke ₹1 lakh se ₹4.5 lakh nikalwane ki poori planning kar li thi. Maine unhe pakad toh liya, par asli shock mujhe 1930 call karke laga."
 
 ### Hook 4 — Senior-Citizen / Family Urgency Hook
@@ -43,23 +43,25 @@
 
 ---
 
-## Clean Spoken Script (Final — Teleprompter Ready, Using Hook 1)
+## Clean Spoken Script (Final — Teleprompter Ready, Using Hook 3)
 
-**[00:00–00:05 REAL CALL AUDIO — `1930-2611270735.mp3`]:**
-*1930 Operator:* *"Lekin aapka koi financial fraud nahi hua hai na?"*
-*Harshal:* *"Matlab police ka stand aisa hai ki jab fraud ho jayega tabhi hum report karenge?"*
-
-**[CUT TO HARSHAL]:** Mere saath ₹4.5 lakh ka insurance scam hote-hote bacha. Aur jab maine dusron ko bachane ke liye 1930 par call kiya, toh unhone scammers ka number note karne se hi mana kar diya.
+Pichle hafte 4 alag scammers ne mujhe call karke ₹1 lakh se ₹4.5 lakh nikalwane ki poori planning kar li thi. Maine unhe pakad toh liya, par asli shock mujhe 1930 call karke laga.
 
 Welcome to Finance with Mozno, main hoon Harshal Jain, aapka personal CFO.
 
-Pichle kuch dinon mein mujhe Star Union Dai-ichi Life Insurance ke naam par lagataar calls aaye. Bola gaya ki meri 2016 ki ek ₹50,000 wali lapsed policy cancel ho rahi hai. Agar abhi close kiya toh sirf ₹5,000 milenge, par agar ₹1 lakh bhara toh ₹3.5 lakh milenge, aur ₹4.5 lakh bhara toh ₹9.48 lakh!
+Mujhe Star Union Dai-ichi Life Insurance ke naam par lagataar calls aaye. Bola gaya ki meri 2016 ki ek ₹50,000 wali lapsed policy cancel ho rahi hai. Agar abhi close kiya toh sirf ₹5,000 milenge, par agar ₹1 lakh bhara toh ₹3.5 lakh milenge, aur ₹4.5 lakh bhara toh ₹9.48 lakh!
 
 Maine unse sirf do basic sawaal pooche: policy par meri Date of Birth kya hai, aur registered email ID kya hai? Ek caller ne alag email banaya, dusre ne alag, aur DOB dono ke paas nahi tha. Upar se Truecaller aur Airtel ne unke fake Regional Manager "Deepak Rastogi" ka asli naam dikha diya, aur company ke official toll-free number par confirm ho gaya ki aisi koi policy exist hi nahi karti.
 
 Ab mera paisa toh bach gaya. Par agle din subah maine socha ki yehi scammers kisi senior citizen ko loot lenge, isliye maine 1930 cybercrime helpline par call kiya.
 
-Sabse shocking part? 1930 operator ne kaha ki jab tak aapka paisa kata nahi hai, hum phone par scammer ka number note nahi kar sakte, aap khud police station jaake complaint karo.
+Sabse shocking part?
+
+**[4-SEC REAL CALL AUDIO — `1930-2611270735.mp3`]:**
+*1930 Operator:* *"Lekin aapka koi financial fraud nahi hua hai na?"*
+*Harshal:* *"Matlab police ka stand aisa hai ki jab fraud ho jayega tabhi hum report karenge?"*
+
+**[CUT TO HARSHAL]:** 1930 operator ne kaha ki jab tak aapka paisa kata nahi hai, hum phone par scammer ka number note nahi kar sakte, aap khud police station jaake complaint karo.
 
 Sochiye, ek working insaan apna kaam chhod kar police station kyun jayega jab uska khud ka nuksaan hi nahi hua? Isi friction ki wajah se 99% attempted scams report hi nahi hote.
 
@@ -75,13 +77,13 @@ Yeh Reel apne parents aur family WhatsApp group mein abhi share karo, aur commen
 
 | Timestamp | Layout & Motion-Graphics UI Cards | Voiceover / Audio | Karaoke Subtitle Highlight |
 | :--- | :--- | :--- | :--- |
-| **00:00 – 00:05** | **[COLD OPEN — REAL AUDIO WAVEFORM]** Deep Charcoal screen with glowing Amber waveform + phone UI card: **`1930 · CYBERCRIME HELPLINE CALL RECORDING`**. | *[Real Audio]* Operator: "Lekin aapka koi financial fraud nahi hua hai na?" Harshal: "Matlab police ka stand aisa hai ki jab fraud ho jayega tabhi hum report karenge?" | *jab fraud ho jayega tabhi* |
-| **00:05 – 00:12** | **[HOOK PAYOFF + INTRO]** Cut to Harshal at desk (1.0x). Red/Amber alert pill: **`₹4.5 Lakh Scam Caught · 1930 Refused Number`**. | Mere saath ₹4.5 lakh ka insurance scam hote-hote bacha. Aur jab maine dusron ko bachane ke liye 1930 par call kiya, toh unhone scammers ka number note karne se hi mana kar diya. Welcome to Finance with Mozno, main hoon Harshal Jain, aapka personal CFO. | *number note karne se hi mana* |
-| **00:12 – 00:23** | **[THE SCAM TRAP]** Off-White scam anatomy card: `Fake 2016 Policy (₹50K)` → `Close Now: Get Only ₹5,000` (Red) vs `Pay ₹1L → Get ₹3.5L` / `Pay ₹4.5L → Get ₹9.48L` (Amber bait). | Pichle kuch dinon mein mujhe Star Union Dai-ichi Life Insurance ke naam par lagataar calls aaye. Bola gaya ki meri 2016 ki ek ₹50,000 wali lapsed policy cancel ho rahi hai. Agar abhi close kiya toh sirf ₹5,000 milenge, par agar ₹1 lakh bhara toh ₹3.5 lakh milenge, aur ₹4.5 lakh bhara toh ₹9.48 lakh! | *₹1 lakh bhara toh ₹3.5 lakh* |
-| **00:23 – 00:35** | **[HOW TO EXPOSE THEM]** 3 rapid verification badges: `1. Different Guessed Emails` · `2. No Date of Birth ("IRDAI Privacy")` · `3. Airtel Spam Tag + Official Toll-Free Check (No Policy)`. | Maine unse sirf do basic sawaal pooche: policy par meri Date of Birth kya hai, aur registered email ID kya hai? Ek caller ne alag email banaya, dusre ne alag, aur DOB dono ke paas nahi tha. Upar se Truecaller aur Airtel ne unke fake Regional Manager "Deepak Rastogi" ka asli naam dikha diya, aur company ke official toll-free number par confirm ho gaya ki aisi koi policy exist hi nahi karti. | *aisi koi policy exist hi nahi karti* |
-| **00:35 – 00:47** | **[THE 1930 BLINDSPOT]** Zoom 1.15x. Split comparison card: `1930 Today: Only After Money Is Lost` vs `Citizen Told: Visit Police Station Physically` → **`99% Attempted Scams Go Unreported`**. | Ab mera paisa toh bach gaya. Par agle din subah maine socha ki yehi scammers kisi senior citizen ko loot lenge, isliye maine 1930 cybercrime helpline par call kiya. Sabse shocking part? 1930 operator ne kaha ki jab tak aapka paisa kata nahi hai, hum phone par scammer ka number note nahi kar sakte, aap khud police station jaake complaint karo. Sochiye, ek working insaan apna kaam chhod kar police station kyun jayega jab uska khud ka nuksaan hi nahi hua? Isi friction ki wajah se 99% attempted scams report hi nahi hote. | *99% attempted scams report hi nahi hote* |
-| **00:47 – 00:55** | **[THE REFORM NEEDED]** Jade Green policy proposal card: **`UPGRADE 1930`** → `Post-Fraud Recovery` **+** **`Preventive Number Flagging in 30 Secs`**. | 1930 har Indian ko yaad hai. Aaj yeh sirf fraud hone ke baad kaam aata hai. Isko ek preventive helpline bhi banna chahiye, jahan log 30 seconds mein active scam numbers flag kar sakein aur telecom companies unhe turant block kar sakein. | *preventive helpline bhi hona chahiye* |
-| **00:55 – 01:05** | **[PRO TIP + CTA]** Jade Green checklist: **`Verify via Official Insurer Toll-Free`** · **`Report on Sanchar Saathi (Chakshu)`**. Lower-third disclaimer (24px Poppins Regular): `"Educational awareness content based on actual call recordings. Not personalized financial advice."` | Pro tip: Kisi bhi lapsed policy call par bharosa mat karo. Hamesha insurer ke official website wale toll-free number par cross-check karo, aur suspicious numbers ko Sanchar Saathi ke Chakshu portal par bhi report karo. Yeh Reel apne parents aur family WhatsApp group mein abhi share karo, aur comment mein batao kya 1930 par preventive reporting shuru honi chahiye? See you in the next one! Tada! | *parents aur family WhatsApp group* |
+| **00:00 – 00:08** | **[HOOK + INTRO]** Harshal at desk (1.0x) with stacked Champagne Gold & Red alert card: **`4 SCAMMERS · ₹1L TO ₹4.5L TRAP`** → **`REAL SHOCK: CALLING 1930`**. | Pichle hafte 4 alag scammers ne mujhe call karke ₹1 lakh se ₹4.5 lakh nikalwane ki poori planning kar li thi. Maine unhe pakad toh liya, par asli shock mujhe 1930 call karke laga. Welcome to Finance with Mozno, main hoon Harshal Jain, aapka personal CFO. | *asli shock mujhe 1930 call karke laga* |
+| **00:08 – 00:19** | **[THE SCAM TRAP]** Off-White scam anatomy card: `Fake 2016 Policy (₹50K)` → `Close Now: Get Only ₹5,000` (Red) vs `Pay ₹1L → Get ₹3.5L` / `Pay ₹4.5L → Get ₹9.48L` (Amber bait). | Mujhe Star Union Dai-ichi Life Insurance ke naam par lagataar calls aaye. Bola gaya ki meri 2016 ki ek ₹50,000 wali lapsed policy cancel ho rahi hai. Agar abhi close kiya toh sirf ₹5,000 milenge, par agar ₹1 lakh bhara toh ₹3.5 lakh milenge, aur ₹4.5 lakh bhara toh ₹9.48 lakh! | *₹1 lakh bhara toh ₹3.5 lakh* |
+| **00:19 – 00:31** | **[HOW TO EXPOSE THEM]** 3 rapid verification badges: `1. Different Guessed Emails` · `2. No Date of Birth ("IRDAI Privacy")` · `3. Airtel Spam Tag + Official Toll-Free Check (No Policy)`. | Maine unse sirf do basic sawaal pooche: policy par meri Date of Birth kya hai, aur registered email ID kya hai? Ek caller ne alag email banaya, dusre ne alag, aur DOB dono ke paas nahi tha. Upar se Truecaller aur Airtel ne unke fake Regional Manager "Deepak Rastogi" ka asli naam dikha diya, aur company ke official toll-free number par confirm ho gaya ki aisi koi policy exist hi nahi karti. | *aisi koi policy exist hi nahi karti* |
+| **00:31 – 00:40** | **[CALLING 1930 + REAL AUDIO PROOF]** Zoom 1.15x, then cut to Deep Charcoal waveform UI card: **`1930 · CYBERCRIME HELPLINE CALL RECORDING`**. | Ab mera paisa toh bach gaya. Par agle din subah maine socha ki yehi scammers kisi senior citizen ko loot lenge, isliye maine 1930 cybercrime helpline par call kiya. Sabse shocking part? *[Real Audio]* Operator: "Lekin aapka koi financial fraud nahi hua hai na?" Harshal: "Matlab police ka stand aisa hai ki jab fraud ho jayega tabhi hum report karenge?" | *jab fraud ho jayega tabhi* |
+| **00:40 – 00:50** | **[THE 1930 BLINDSPOT]** Cut back to Harshal + split comparison card: `1930 Today: Only After Money Is Lost` vs `Citizen Told: Visit Police Station Physically` → **`99% Attempted Scams Go Unreported`**. | 1930 operator ne kaha ki jab tak aapka paisa kata nahi hai, hum phone par scammer ka number note nahi kar sakte, aap khud police station jaake complaint karo. Sochiye, ek working insaan apna kaam chhod kar police station kyun jayega jab uska khud ka nuksaan hi nahi hua? Isi friction ki wajah se 99% attempted scams report hi nahi hote. | *99% attempted scams report hi nahi hote* |
+| **00:50 – 00:58** | **[THE REFORM NEEDED]** Jade Green policy proposal card: **`UPGRADE 1930`** → `Post-Fraud Recovery` **+** **`Preventive Number Flagging in 30 Secs`**. | 1930 har Indian ko yaad hai. Aaj yeh sirf fraud hone ke baad kaam aata hai. Isko ek preventive helpline bhi banna chahiye, jahan log 30 seconds mein active scam numbers flag kar sakein aur telecom companies unhe turant block kar sakein. | *preventive helpline bhi banna chahiye* |
+| **00:58 – 01:07** | **[PRO TIP + CTA]** Zoom 1.15x. Jade Green checklist: **`Verify via Official Insurer Toll-Free`** · **`Report on Sanchar Saathi (Chakshu)`**. Lower-third disclaimer (24px Poppins Regular): `"Educational awareness content based on actual call recordings. Not personalized financial advice."` | Pro tip: Kisi bhi lapsed policy call par bharosa mat karo. Hamesha insurer ke official website wale toll-free number par cross-check karo, aur suspicious numbers ko Sanchar Saathi ke Chakshu portal par bhi report karo. Yeh Reel apne parents aur family WhatsApp group mein abhi share karo, aur comment mein batao kya 1930 par preventive reporting shuru honi chahiye? See you in the next one! Tada! | *parents aur family WhatsApp group* |
 
 ---
 
