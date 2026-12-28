@@ -3,7 +3,7 @@
 * **Status:** Draft Ready for Recording (3-Part Series)
 * **Topic:** Chronological Breakdown of a Lapsed Insurance Policy Scam (Calls 1–4 in Part 1, Calls 5–8 & `1930` Recording in Part 2) Connected to December 2026 Cyber Threat Alerts Across 6 Indian Banks & Why `1930` Must Become Preventive (Part 3)
 * **Speaker:** CA Harshal Jain (Founder, Mozno Wealth)
-* **Target Duration:** Part 1 (~55–60 sec) | Part 2 (~60–65 sec) | Part 3 (~60–65 sec)
+* **Target Duration:** Part 1 (~55–60 sec) | Part 2 (~60–65 sec) | Part 3 (~40–45 sec)
 * **Format:** 9:16 Vertical Reels (1080×1920)
 * **Visual Theme:** Deep Charcoal (`#0D0D0D`), Off-White UI Cards (`#F5F0E8`), Jade Green (`#009677`), Amber (`#FFC107`), Champagne Gold (`#C5A059`)
 * **Persistent Brand Assets:** Mozno Shield watermark top-right (8% opacity) | `@financewithmozno` bottom-left (60% opacity)
@@ -136,19 +136,7 @@ Pichle 2 hafton mein India ke 6 bade banks, Bank of Maharashtra, Kotak, Axis, Sa
 
 Welcome to Finance with Mozno, main hoon Harshal Jain, aapka personal CFO.
 
-Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit achanak gayab nahi ho raha. Zyadatar shutdowns precautionary the. Par jo ho raha hai woh serious warning hai:
-
-Bank of Maharashtra: OTP aur maker-checker controls bypass karke corporate accounts se ₹92.54 crore, 1,113 unauthorized transactions ke zariye nikal liye gaye.
-
-Kotak Mahindra Bank: Cloud infrastructure par suspicious activity mili, toh bank ne lagbhag 19 ghante ke liye digital aur UPI services temporarily roki. Baad mein restore ho gayi aur koi customer loss nahi hua.
-
-Bank of India: Attempted cyber incident aur suspected credential compromise ke baad outward transfers aur QR payments temporarily hold kiye gaye.
-
-Saraswat Bank: Precaution ke taur par mobile banking, net banking aur website temporarily band ki gayi, aur bank ne confirm kiya ki customer accounts safe hain.
-
-Axis Bank: 27 December ko stock exchanges ko ek cybersecurity incident disclose kiya aur forensic audit shuru kiya, jabki core banking aur payments chalu rahe.
-
-Aur 6th bank, Indian Bank: Heavy automated malicious traffic ke baad internet banking temporarily disable karni padi. Isi dauran SBI ne bhi 3,897 customer records ke dark-web exposure ki jaankari di.
+Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit gayab nahi ho raha; zyadatar shutdowns precautionary the. Kahin Bank of Maharashtra mein OTP aur controls bypass karke ₹92.54 crore ka cyber fraud hua, toh kahin Kotak, Axis, Saraswat, Bank of India aur Indian Bank ko suspicious activity ya cyber alerts ke chalte apni digital services, UPI ya netbanking temporarily rokni padi ya incident disclose karna pada.
 
 Ab dot connect karo. Ek taraf bank systems par nonstop cyber probes ho rahe hain, aur dusri taraf leaked customer data se Part 1 aur Part 2 jaise organized call-center scams chal rahe hain.
 
@@ -160,28 +148,20 @@ Yeh 3-part series apne parents aur family WhatsApp group mein abhi share karo. C
 
 ---
 
-## Shot-by-Shot Cue Sheet — Part 3 (~60–65 Seconds)
+## Shot-by-Shot Cue Sheet — Part 3 (~40–45 Seconds)
 
 | Timestamp | Layout & Motion-Graphics UI Cards | Voiceover (Harshal) | Karaoke Subtitle Highlight |
 | :--- | :--- | :--- | :--- |
 | **00:00 – 00:09** | **[HOOK + INTRO]** Harshal at desk (1.0x). Bold Charcoal & Red grid card showing 6 bank tiles: **`BoM · KOTAK · AXIS · SARASWAT · BOI · INDIAN BANK`** → sub-pill: **`DEC 2026 CYBER ALERTS`**. | Pichle 2 hafton mein India ke 6 bade banks, Bank of Maharashtra, Kotak, Axis, Saraswat, Bank of India aur Indian Bank, cyber threat alerts ki chapet mein aa chuke hain! Aur isi beech 1930 helpline bina loss ke scam numbers note tak nahi kar rahi. Welcome to Finance with Mozno, main hoon Harshal Jain, aapka personal CFO. | *6 bade banks cyber threat alerts* |
-| **00:09 – 00:15** | **[CALM CONTEXT]** Jade Green reassuring pill: **`Don't Panic · Most Shutdowns Were Precautionary`**. | Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit achanak gayab nahi ho raha. Zyadatar shutdowns precautionary the. Par jo ho raha hai woh serious warning hai: | *panic karne ki zaroorat nahi* |
-| **00:15 – 00:36** | **[THE 6-BANK WAVE]** Rapid crisp cards animated sequentially: `1. Bank of Maharashtra: ₹92.54 Cr · 1,113 Txns` (Red) → `2. Kotak: ~19 Hr Digital Pause (No Loss)` → `3. BOI: Outward Transfers/QR Paused` → `4. Saraswat: Apps/Web Held Offline (Safe)` → `5. Axis Bank: Incident Disclosed Dec 27` → `6. Indian Bank: Heavy Malicious Traffic` + footer tag `SBI: 3,897 Records Exposed`. | Bank of Maharashtra: OTP aur maker-checker controls bypass karke corporate accounts se ₹92.54 crore, 1,113 unauthorized transactions ke zariye nikal liye gaye. Kotak Mahindra Bank: Cloud infrastructure par suspicious activity mili, toh bank ne lagbhag 19 ghante ke liye digital aur UPI services temporarily roki. Baad mein restore ho gayi aur koi customer loss nahi hua. Bank of India: Attempted cyber incident aur suspected credential compromise ke baad outward transfers aur QR payments temporarily hold kiye gaye. Saraswat Bank: Precaution ke taur par mobile banking, net banking aur website temporarily band ki gayi, aur bank ne confirm kiya ki customer accounts safe hain. Axis Bank: 27 December ko stock exchanges ko ek cybersecurity incident disclose kiya aur forensic audit shuru kiya, jabki core banking aur payments chalu rahe. Aur 6th bank, Indian Bank: Heavy automated malicious traffic ke baad internet banking temporarily disable karni padi. Isi dauran SBI ne bhi 3,897 customer records ke dark-web exposure ki jaankari di. | *₹92.54 crore · 1,113 unauthorized transactions* |
-| **00:36 – 00:49** | **[CONNECTING THE DOTS + 1930 REFORM]** Zoom 1.15x. Dual flow card: `Bank Cyber Probes` + `Leaked Data Scam Calls` → **`UPGRADE 1930: Post-Fraud + 30-Sec Preventive Flagging`**. | Ab dot connect karo. Ek taraf bank systems par nonstop cyber probes ho rahe hain, aur dusri taraf leaked customer data se Part 1 aur Part 2 jaise organized call-center scams chal rahe hain. Isliye 1930 har Indian ko yaad hai, aur yeh sirf fraud hone ke baad ki remedy nahi rehni chahiye. Isko ek preventive helpline bhi banna padega, jahan log 30 seconds mein active scam numbers flag kar sakein taaki fraud kisi aur ke saath hone se pehle hi ruk jaaye. | *preventive helpline bhi banna padega* |
-| **00:49 – 01:02** | **[PRO TIP + FINALE CTA]** Jade Green 3-item checklist: **`Verify Official Toll-Free`** · **`Set Daily UPI/Netbanking Limits`** · **`Flag on Sanchar Saathi (Chakshu)`**. Lower-third disclaimer (24px Poppins Regular): `"Educational awareness based on public disclosures and recorded calls. Not financial advice."` | Pro tip: Kisi bhi incoming policy ya bank call par bharosa mat karo, hamesha official website wale toll-free number par verify karo. Apni UPI aur netbanking par daily limit set karo aur weekly statement check karo. Aur jab tak 1930 par on-call preventive reporting nahi aati, suspicious numbers ko Sanchar Saathi ke Chakshu portal par flag karo. Yeh 3-part series apne parents aur family WhatsApp group mein abhi share karo. Comment mein batao kya 1930 par preventive reporting shuru honi chahiye, aur follow karo Mozno Wealth ko. See you in the next one! Tada! | *3-part series family group mein share karo* |
+| **00:09 – 00:22** | **[THE 6-BANK SUMMARY]** Jade Green pill: **`Most Shutdowns Were Precautionary`** → Single summary card: **`BoM: ₹92.54 Cr Fraud`** + **`Kotak · Axis · Saraswat · BOI · Indian Bank: Alerts & Temp Pauses`**. | Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit gayab nahi ho raha; zyadatar shutdowns precautionary the. Kahin Bank of Maharashtra mein OTP aur controls bypass karke ₹92.54 crore ka cyber fraud hua, toh kahin Kotak, Axis, Saraswat, Bank of India aur Indian Bank ko suspicious activity ya cyber alerts ke chalte apni digital services, UPI ya netbanking temporarily rokni padi ya incident disclose karna pada. | *₹92.54 crore ka cyber fraud* |
+| **00:22 – 00:34** | **[CONNECTING THE DOTS + 1930 REFORM]** Zoom 1.15x. Dual flow card: `Bank Cyber Probes` + `Leaked Data Scam Calls` → **`UPGRADE 1930: Post-Fraud + 30-Sec Preventive Flagging`**. | Ab dot connect karo. Ek taraf bank systems par nonstop cyber probes ho rahe hain, aur dusri taraf leaked customer data se Part 1 aur Part 2 jaise organized call-center scams chal rahe hain. Isliye 1930 har Indian ko yaad hai, aur yeh sirf fraud hone ke baad ki remedy nahi rehni chahiye. Isko ek preventive helpline bhi banna padega, jahan log 30 seconds mein active scam numbers flag kar sakein taaki fraud kisi aur ke saath hone se pehle hi ruk jaaye. | *preventive helpline bhi banna padega* |
+| **00:34 – 00:45** | **[PRO TIP + FINALE CTA]** Jade Green 3-item checklist: **`Verify Official Toll-Free`** · **`Set Daily UPI/Netbanking Limits`** · **`Flag on Sanchar Saathi (Chakshu)`**. Lower-third disclaimer (24px Poppins Regular): `"Educational awareness based on public disclosures and recorded calls. Not financial advice."` | Pro tip: Kisi bhi incoming policy ya bank call par bharosa mat karo, hamesha official website wale toll-free number par verify karo. Apni UPI aur netbanking par daily limit set karo aur weekly statement check karo. Aur jab tak 1930 par on-call preventive reporting nahi aati, suspicious numbers ko Sanchar Saathi ke Chakshu portal par flag karo. Yeh 3-part series apne parents aur family WhatsApp group mein abhi share karo. Comment mein batao kya 1930 par preventive reporting shuru honi chahiye, aur follow karo Mozno Wealth ko. See you in the next one! Tada! | *3-part series family group mein share karo* |
 
 ---
 
 ## Companion Instagram Description — Part 3 (English Only)
 
-Over the past two weeks in December 2026, 6 major Indian banks reported cyber incidents, unauthorized transaction attempts, or precautionary digital pauses. Most outages were defensive containment steps, so there is no need to panic about bank deposits, yet the pattern demands attention:
-
-1. **Bank of Maharashtra:** Cybercriminals bypassed OTP and maker-checker controls on corporate accounts, siphoning off ₹92.54 crore through 1,113 unauthorized transactions.
-2. **Kotak Mahindra Bank:** Suspicious activity tied to cloud infrastructure triggered a roughly 19-hour precautionary shutdown of digital and UPI services. Services resumed with no customer financial loss.
-3. **Bank of India (BOI):** An attempted cyber incident and suspected credential compromise prompted a temporary hold on outward fund transfers and QR payments.
-4. **Saraswat Co-operative Bank:** Mobile banking, net banking, and the website were temporarily placed offline as a precaution. The bank confirmed customer accounts remained safe.
-5. **Axis Bank:** On 27 December 2026, Axis Bank disclosed a cybersecurity incident to stock exchanges and began a forensic assessment. Core banking and payments continued running.
-6. **Indian Bank:** Heavy automated malicious traffic led to a temporary pause on internet banking. During the same wave, SBI also disclosed a dark-web exposure involving 3,897 customer records.
+Over the past two weeks in December 2026, 6 major Indian banks reported cyber incidents, attempted intrusions, or precautionary digital pauses. There is no need to panic about bank deposits, as most shutdowns were defensive steps. Bank of Maharashtra saw ₹92.54 crore siphoned off after OTP and approval controls were bypassed on corporate accounts, while Kotak Mahindra Bank, Axis Bank, Saraswat Co-operative Bank, Bank of India, and Indian Bank disclosed security incidents or temporarily paused digital services, UPI, or netbanking to contain suspicious activity.
 
 **Why This Connects to Parts 1 and 2:**
 While attackers probe bank infrastructure directly, leaked customer records keep organized call-center scams (like the 4 callers in Parts 1 and 2) running every day.
