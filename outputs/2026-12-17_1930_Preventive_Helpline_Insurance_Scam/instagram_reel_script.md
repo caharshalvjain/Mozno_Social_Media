@@ -1,9 +1,9 @@
 # Instagram Reel Series (3 Parts): "Haa, Mere Saath Scam Hua" — From 4 Scam Calls to 1930 & 11 Indian Banks Hit by Cyber Incidents
 
-* **Status:** Draft Ready for Recording (3-Part Series)
+* **Status:** Final Script Ready for Recording (3-Part Series)
 * **Topic:** Chronological Breakdown of a Lapsed Insurance Policy Scam (Calls 1–4 in Part 1, Calls 5–8 & `1930` Recording in Part 2) Connected to December 2026 Cyber Threat Alerts Across 11 Indian Banks (12 Financial Entities Including SBI Life Insurance), Preventive Customer Actions & Why `1930` Must Become Preventive (Part 3)
 * **Speaker:** CA Harshal Jain (Founder, Mozno Wealth)
-* **Target Duration:** Part 1 (~55–60 sec) | Part 2 (~60–65 sec) | Part 3 (~55–60 sec)
+* **Target Duration:** Part 1 (~55–60 sec) | Part 2 (~60–65 sec) | Part 3 (~45–50 sec)
 * **Format:** 9:16 Vertical Reels (1080×1920)
 * **Visual Theme:** Deep Charcoal (`#0D0D0D`), Off-White UI Cards (`#F5F0E8`), Jade Green (`#009677`), Amber (`#FFC107`), Champagne Gold (`#C5A059`)
 * **Persistent Brand Assets:** Mozno Shield watermark top-right (8% opacity) | `@financewithmozno` bottom-left (60% opacity)
@@ -128,37 +128,37 @@ Follow `@financewithmozno` so you catch the final part of this series.
 
 ## Clean Spoken Script — Part 3 (Teleprompter Ready)
 
-Haa, mere saath scam hua. Par is mahine sirf main nahi, India ke 11 banks, Bank of Maharashtra, Kotak, Axis, Saraswat, Bank of India, SBI aur Indian Bank jaise bade naam, cyber threat alerts ki chapet mein aa chuke hain! Aur isi beech 1930 helpline bina loss ke scam numbers note tak nahi kar rahi.
+Haa, mere saath scam hua. Par is mahine sirf main nahi, India ke 11 bade banks cyber threat alerts ki chapet mein aa chuke hain!
 
-Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit gayab nahi ho raha; zyadatar pauses precautionary the. Kahin Bank of Maharashtra mein OTP aur controls bypass karke ₹92.54 crore ka cyber fraud hua, toh kahin Kotak, Axis, Saraswat, Bank of India, Indian Bank, SBI, CSB, Karur Vysya, Punjab & Sind aur Jio Payments Bank jaise 11 banks ko cyber alerts, suspicious activity ya data exposure ke chalte precautionary steps lene pade.
+Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit gayab nahi ho raha; zyadatar pauses precautionary the. Except for Bank of Maharashtra jismein OTP aur controls bypass karke ₹92.54 crore ka cyber fraud hua hai. Baaki banks ko cyber alerts, suspicious activity ya data exposure ke chalte precautionary steps lene pade.
 
-Ab dot connect karo. Ek taraf bank systems par nonstop cyber probes ho rahe hain, aur dusri taraf leaked customer data se Part 1 aur Part 2 jaise organized call-center scams chal rahe hain.
+Ab dot connect karo. Ek taraf bank systems par nonstop cyber probes ho rahe hain, aur dusri taraf leaked customer data use karke Part 1 aur Part 2 jaise organized call-center scams chal rahe hain.
 
-Isliye 1930 har Indian ko yaad hai, aur yeh sirf fraud hone ke baad ki remedy nahi rehni chahiye. Isko ek preventive helpline bhi banna padega, jahan log 30 seconds mein active scam numbers flag kar sakein taaki fraud kisi aur ke saath hone se pehle hi ruk jaaye.
+Isliye 1930 har Indian ko yaad rakhna hai, aur yeh sirf fraud hone ke baad ki remedy nahi rehni chahiye. Isko ek preventive helpline bhi banna padega, jahan log 30 seconds mein active scam numbers flag kar sakein taaki fraud kisi aur ke saath hone se pehle hi ruk jaaye.
 
-Tab tak khud ko bachane ke 3 practical steps:
+Tab tak khud ko safe rakhne ke liye yeh 3 practical steps follow karo:
 
-Number 1: Apna salary aur core savings account UPI aur third-party apps se bilkul alag rakho. Daily UPI payments ke liye ek alag low-balance account rakho, around ₹10,000 se ₹25,000 tak ka.
+Number 1: Apna salary aur core savings account ko third-party UPI apps se bilkul alag rakho. Daily UPI payments ke liye ek alag low-balance account rakho.
 
-Number 2: UPI aur netbanking par daily transaction limits kam karo, unused international transactions aur Tap-and-Pay OFF rakho, passwords regularly change karo, aur har bank ya policy call sirf official website ke toll-free number par verify karo.
+Number 2: UPI aur netbanking par daily transaction limits reduce karo, unused international transactions aur Tap-and-Pay OFF karo, passwords regularly change karo.
 
-Number 3: Kabhi bhi unknown links, APK files ya AnyDesk jaise screen-sharing apps download mat karo. Suspicious numbers turant Sanchar Saathi ke Chakshu portal par flag karo, aur agar kabhi paisa kat jaaye toh Golden Hour mein 1930 dial karo.
+Number 3: Kabhi bhi unknown links, APK files download mat karo. Suspicious numbers turant Sanchar Saathi ke Chakshu portal par flag karo, aur agar kabhi paisa kat jaaye toh turant 1930 dial karo.
 
 Description mein aapke liye poori 11 banks ki verified list aur 6-point preventive safety checklist di gayi hai.
 
-Yeh 3-part series apne parents aur family WhatsApp group mein abhi share karo, comment mein batao kya 1930 par preventive reporting shuru honi chahiye, aur follow karo Mozno Wealth ko. See you in the next one! Tada!
+Yeh 3-part series apne parents aur family WhatsApp group mein abhi share karo, comment mein batao kya 1930 par preventive reporting shuru honi chahiye. See you in the next one! Tada!
 
 ---
 
-## Shot-by-Shot Cue Sheet — Part 3 (~55–60 Seconds)
+## Shot-by-Shot Cue Sheet — Part 3 (~45–50 Seconds)
 
 | Timestamp | Layout & Motion-Graphics UI Cards | Voiceover (Harshal) | Karaoke Subtitle Highlight |
 | :--- | :--- | :--- | :--- |
-| **00:00 – 00:09** | **[PART 3 HOOK]** Harshal at desk (1.0x) with distinct **Champagne Gold/Jade `PART 3` pill** at `00:00`: **`HAA, MERE SAATH SCAM HUA · PART 3`** → **`11 INDIAN BANKS HIT (DEC 2026)`** (`BoM · Kotak · Axis · Saraswat · BOI · SBI · Indian Bank +4 More`). | Haa, mere saath scam hua. Par is mahine sirf main nahi, India ke 11 banks, Bank of Maharashtra, Kotak, Axis, Saraswat, Bank of India, SBI aur Indian Bank jaise bade naam, cyber threat alerts ki chapet mein aa chuke hain! Aur isi beech 1930 helpline bina loss ke scam numbers note tak nahi kar rahi. | *India ke 11 banks cyber threat alerts* |
-| **00:09 – 00:22** | **[THE 11-BANK SUMMARY]** Jade Green pill: **`Most Pauses Were Precautionary`** → Single clean summary card: **`BoM: ₹92.54 Cr Fraud`** + **`Kotak · Axis · Saraswat · BOI · Indian Bank · SBI · CSB · KVB · P&SB · Jio PB`**. | Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit gayab nahi ho raha; zyadatar pauses precautionary the. Kahin Bank of Maharashtra mein OTP aur controls bypass karke ₹92.54 crore ka cyber fraud hua, toh kahin Kotak, Axis, Saraswat, Bank of India, Indian Bank, SBI, CSB, Karur Vysya, Punjab & Sind aur Jio Payments Bank jaise 11 banks ko cyber alerts, suspicious activity ya data exposure ke chalte precautionary steps lene pade. | *₹92.54 crore ka cyber fraud* |
-| **00:22 – 00:34** | **[DOT-CONNECT + 1930 REFORM]** Zoom 1.15x. Dual flow card: `Bank Cyber Probes` + `Leaked Data Scam Calls` → **`UPGRADE 1930: Post-Fraud + 30-Sec Preventive Flagging`**. | Ab dot connect karo. Ek taraf bank systems par nonstop cyber probes ho rahe hain, aur dusri taraf leaked customer data se Part 1 aur Part 2 jaise organized call-center scams chal rahe hain. Isliye 1930 har Indian ko yaad hai, aur yeh sirf fraud hone ke baad ki remedy nahi rehni chahiye. Isko ek preventive helpline bhi banna padega, jahan log 30 seconds mein active scam numbers flag kar sakein taaki fraud kisi aur ke saath hone se pehle hi ruk jaaye. | *preventive helpline bhi banna padega* |
-| **00:34 – 00:50** | **[3 PREVENTIVE STEPS]** Crisp 3-card Jade Green checklist animating sequentially: **`1. Separate UPI Account (₹10K–₹25K Cap)`** → **`2. Lower Limits · Disable Intl/Tap-to-Pay · Verify Official Toll-Free`** → **`3. Zero Unknown APKs · Flag on Chakshu / Golden Hour 1930`**. | Tab tak khud ko bachane ke 3 practical steps: Number 1: Apna salary aur core savings account UPI aur third-party apps se bilkul alag rakho. Daily UPI payments ke liye ek alag low-balance account rakho, around ₹10,000 se ₹25,000 tak ka. Number 2: UPI aur netbanking par daily transaction limits kam karo, unused international transactions aur Tap-and-Pay OFF rakho, passwords regularly change karo, aur har bank ya policy call sirf official website ke toll-free number par verify karo. Number 3: Kabhi bhi unknown links, APK files ya AnyDesk jaise screen-sharing apps download mat karo. Suspicious numbers turant Sanchar Saathi ke Chakshu portal par flag karo, aur agar kabhi paisa kat jaaye toh Golden Hour mein 1930 dial karo. | *around ₹10,000 se ₹25,000 tak ka* |
-| **00:50 – 00:59** | **[DESCRIPTION CUE + FINALE CTA]** Zoom 1.15x. Off-White badge: **`Full 11-Bank List & 6-Point Checklist in Description`**. Lower-third disclaimer (24px Poppins Regular): `"Educational awareness based on public disclosures and recorded calls. Not financial advice."` | Description mein aapke liye poori 11 banks ki verified list aur 6-point preventive safety checklist di gayi hai. Yeh 3-part series apne parents aur family WhatsApp group mein abhi share karo, comment mein batao kya 1930 par preventive reporting shuru honi chahiye, aur follow karo Mozno Wealth ko. See you in the next one! Tada! | *11 banks ki verified list* |
+| **00:00 – 00:06** | **[PART 3 HOOK]** Harshal at desk (1.0x) with distinct **Champagne Gold/Jade `PART 3` pill** at `00:00`: **`HAA, MERE SAATH SCAM HUA · PART 3`** → **`11 BADE BANKS · DEC 2026 CYBER ALERTS`**. | Haa, mere saath scam hua. Par is mahine sirf main nahi, India ke 11 bade banks cyber threat alerts ki chapet mein aa chuke hain! | *India ke 11 bade banks* |
+| **00:06 – 00:16** | **[THE 11-BANK SUMMARY]** Jade Green pill: **`Most Pauses Were Precautionary`** → Single clean summary card: **`Except BoM: ₹92.54 Cr Fraud`** + **`10 Other Banks: Alerts & Precautions`**. | Pehle clearly samajh lo, panic karne ki zaroorat nahi hai aur aapka deposit gayab nahi ho raha; zyadatar pauses precautionary the. Except for Bank of Maharashtra jismein OTP aur controls bypass karke ₹92.54 crore ka cyber fraud hua hai. Baaki banks ko cyber alerts, suspicious activity ya data exposure ke chalte precautionary steps lene pade. | *₹92.54 crore ka cyber fraud* |
+| **00:16 – 00:28** | **[DOT-CONNECT + 1930 REFORM]** Zoom 1.15x. Dual flow card: `Bank Cyber Probes` + `Leaked Data Scam Calls` → **`UPGRADE 1930: Post-Fraud + 30-Sec Preventive Flagging`**. | Ab dot connect karo. Ek taraf bank systems par nonstop cyber probes ho rahe hain, aur dusri taraf leaked customer data use karke Part 1 aur Part 2 jaise organized call-center scams chal rahe hain. Isliye 1930 har Indian ko yaad rakhna hai, aur yeh sirf fraud hone ke baad ki remedy nahi rehni chahiye. Isko ek preventive helpline bhi banna padega, jahan log 30 seconds mein active scam numbers flag kar sakein taaki fraud kisi aur ke saath hone se pehle hi ruk jaaye. | *preventive helpline bhi banna padega* |
+| **00:28 – 00:41** | **[3 PREVENTIVE STEPS]** Crisp 3-card Jade Green checklist animating sequentially: **`1. Separate Core Savings & UPI Account`** → **`2. Lower Limits · Disable Intl/Tap-and-Pay · Update Passwords`** → **`3. Zero Unknown Links/APKs · Chakshu + Dial 1930`**. | Tab tak khud ko safe rakhne ke liye yeh 3 practical steps follow karo: Number 1: Apna salary aur core savings account ko third-party UPI apps se bilkul alag rakho. Daily UPI payments ke liye ek alag low-balance account rakho. Number 2: UPI aur netbanking par daily transaction limits reduce karo, unused international transactions aur Tap-and-Pay OFF karo, passwords regularly change karo. Number 3: Kabhi bhi unknown links, APK files download mat karo. Suspicious numbers turant Sanchar Saathi ke Chakshu portal par flag karo, aur agar kabhi paisa kat jaaye toh turant 1930 dial karo. | *3 practical steps follow karo* |
+| **00:41 – 00:49** | **[DESCRIPTION CUE + FINALE CTA]** Zoom 1.15x. Off-White badge: **`Full 11-Bank List & 6-Point Checklist in Description`**. Lower-third disclaimer (24px Poppins Regular): `"Educational awareness based on public disclosures and recorded calls. Not financial advice."` | Description mein aapke liye poori 11 banks ki verified list aur 6-point preventive safety checklist di gayi hai. Yeh 3-part series apne parents aur family WhatsApp group mein abhi share karo, comment mein batao kya 1930 par preventive reporting shuru honi chahiye. See you in the next one! Tada! | *11 banks ki verified list* |
 
 ---
 
